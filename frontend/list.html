@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!-- 姓名：【戚瑞雯】 | 学号：【24002120520】 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>我的收藏 - QQ音乐</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/qiruiwen.css">
+</head>
+<body>
+  <div class="qrw_page qrw_fav_page">
+    <header class="qrw_fav_head">
+      <a class="qrw_back" href="index.html" data-qrw-icon="back"></a>
+      <h1>我的收藏</h1>
+      <div class="qrw_fav_head_icons">
+        <span data-qrw-icon="crown" data-qrw-size="21"></span>
+        <span data-qrw-icon="share" data-qrw-size="20"></span>
+        <span data-qrw-icon="more" data-qrw-size="20"></span>
+      </div>
+    </header>
+
+    <div class="qrw_fav_tabs" id="qrw_fav_tabs">
+      <button class="qrw_fav_tab qrw_fav_tab_active">歌曲 <i id="qrw_fav_count">0</i></button>
+      <button class="qrw_fav_tab">专辑 <i>1</i></button>
+      <button class="qrw_fav_tab">歌单 <i id="qrw_fav_plcount">4</i></button>
+      <button class="qrw_fav_tab">有声节目 <i>1</i></button>
+      <button class="qrw_fav_tab">视频</button>
+    </div>
+
+    <div class="qrw_fav_search">
+      <span data-qrw-icon="search" data-qrw-size="17"></span>
+      <input id="qrw_fav_kw" type="search" placeholder="搜索我收藏的歌曲">
+    </div>
+
+    <div class="qrw_fav_banner">
+      <span class="qrw_fav_banner_icon" data-qrw-icon="music" data-qrw-size="18"></span>
+      <p>你的曲库很庞大</p>
+      <span class="qrw_fav_banner_close" data-qrw-icon="close" data-qrw-size="16"></span>
+    </div>
+
+    <div class="qrw_fav_tools">
+      <button class="qrw_fav_playall" id="qrw_fav_playall">
+        <span class="qrw_fav_playicon" data-qrw-icon="play" data-qrw-size="16"></span>全部播放(<i id="qrw_fav_all">0</i>)
+      </button>
+      <div class="qrw_fav_tools_icons">
+        <span data-qrw-icon="download" data-qrw-size="21"></span>
+        <span data-qrw-icon="list" data-qrw-size="21"></span>
+        <span data-qrw-icon="more" data-qrw-size="21"></span>
+      </div>
+    </div>
+
+    <div class="qrw_fav_list" id="qrw_fav_list">
+      <div class="qrw_skeleton">正在加载收藏歌曲…</div>
+    </div>
+  </div>
+
+  <script src="js/qrw_common.js"></script>
+  <script src="js/qrw_list.js"></script>
+</body>
+</html>

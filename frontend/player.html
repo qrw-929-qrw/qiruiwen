@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<!-- 姓名：【戚瑞雯】 | 学号：【24002120520】 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>正在播放 - QQ音乐</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/qiruiwen.css">
+</head>
+<body>
+  <div class="qrw_page qrw_player_page" id="qrw_player_page">
+    <header class="qrw_pl_top">
+      <a class="qrw_pl_back" href="index.html" data-qrw-icon="down" data-qrw-size="26"></a>
+      <span class="qrw_pl_dots"><i></i><i></i><i></i></span>
+      <div class="qrw_pl_top_right">
+        <button class="qrw_pl_icon" data-qrw-icon="tshirt" data-qrw-size="24"></button>
+        <button class="qrw_pl_icon" data-qrw-icon="share" data-qrw-size="23"></button>
+      </div>
+    </header>
+
+    <div class="qrw_player_vinyl qrw_pl_vinyl" id="qrw_vinyl">
+      <div class="qrw_vinyl_ring">
+        <img id="qrw_player_cover" src="images/qrw_cover_01.svg" alt="专辑封面">
+      </div>
+    </div>
+
+    <div class="qrw_player_meta qrw_pl_meta">
+      <div class="qrw_pl_title_row">
+        <h1 id="qrw_player_name">江南</h1>
+        <button class="qrw_pl_like" id="qrw_like_btn">
+          <span data-qrw-icon="heart" data-qrw-size="21"></span>
+          <em>3000w+</em>
+        </button>
+      </div>
+      <div class="qrw_pl_artist" id="qrw_player_artist">林俊杰</div>
+      <div class="qrw_pl_tags">
+        <span class="qrw_pl_tag"><i data-qrw-icon="user" data-qrw-size="12"></i><b id="qrw_player_plays">8k人在听</b></span>
+        <span class="qrw_pl_tag"><i data-qrw-icon="music" data-qrw-size="12"></i>12</span>
+        <span class="qrw_pl_tag">臻品全景声</span>
+        <span class="qrw_pl_tag">VIP</span>
+        <span class="qrw_pl_tag">原声</span>
+        <span class="qrw_pl_tag">MV</span>
+      </div>
+      <p class="qrw_pl_credit">词：林秋离 / 曲：林俊杰 / 编曲：蔡政勋、陈建玮</p>
+      <span id="qrw_player_sub" hidden>正在播放</span>
+      <span id="qrw_player_album" hidden></span>
+    </div>
+
+    <div class="qrw_pl_stage" id="qrw_lyric_toggle" title="轻点显示歌词">
+      <div class="qrw_lyric_box" id="qrw_lyric_box">
+        <div class="qrw_lyric_line">正在加载歌词…</div>
+      </div>
+      <canvas class="qrw_player_canvas" id="qrw_spectrum_canvas" width="700" height="80"></canvas>
+    </div>
+
+    <div class="qrw_pl_actions">
+      <span class="qrw_pl_action"><i data-qrw-icon="share" data-qrw-size="21"></i><b>1.3亿+</b></span>
+      <span class="qrw_pl_action"><i data-qrw-icon="wave" data-qrw-size="21"></i><b>On</b></span>
+      <span class="qrw_pl_action"><i data-qrw-icon="download" data-qrw-size="21"></i></span>
+      <span class="qrw_pl_action"><i data-qrw-icon="comment" data-qrw-size="21"></i><b>热评</b></span>
+      <span class="qrw_pl_action"><i data-qrw-icon="more" data-qrw-size="21"></i></span>
+    </div>
+
+    <div class="qrw_progress qrw_pl_progress">
+      <div class="qrw_progress_bar" id="qrw_progress_bar">
+        <div class="qrw_progress_inner" id="qrw_progress_inner"></div>
+        <div class="qrw_progress_dot" id="qrw_progress_dot"></div>
+      </div>
+      <div class="qrw_progress_time">
+        <span id="qrw_time_current">00:00</span>
+        <span id="qrw_time_total">04:27</span>
+      </div>
+    </div>
+
+    <div class="qrw_pl_controls">
+      <button data-qrw-icon="refresh" data-qrw-size="25" title="循环"></button>
+      <button id="qrw_prev_btn" data-qrw-icon="prev" data-qrw-size="28"></button>
+      <button class="qrw_play_btn qrw_pl_play" id="qrw_play_btn" data-qrw-icon="pause"></button>
+      <button id="qrw_next_btn" data-qrw-icon="next" data-qrw-size="28"></button>
+      <button data-qrw-icon="list" data-qrw-size="26" title="播放列表"></button>
+    </div>
+  </div>
+
+  <script src="js/qrw_common.js"></script>
+  <script src="js/qrw_player.js"></script>
+</body>
+</html>

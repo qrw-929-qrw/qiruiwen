@@ -1,0 +1,10 @@
+# 姓名：【戚瑞雯】 | 学号：【24002120520】 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash
+node_modules/
+backend/.env
+.DS_Store
+.trae/
+.trae-html-share-packages/
+.vscode/
+*.docx
+*.zip
+/tmp/

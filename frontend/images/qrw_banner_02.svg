@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<defs><linearGradient id="g52" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#247e2a"/><stop offset="100%" stop-color="#41d6af"/></linearGradient>
+<filter id="b52"><feGaussianBlur stdDeviation="75.0"/></filter></defs>
+<rect width="900" height="420" fill="url(#g52)"/>
+<g filter="url(#b52)">
+<circle cx="389" cy="29" r="302" fill="#e051a7" opacity="0.25"/>
+<circle cx="272" cy="0" r="218" fill="#e051a7" opacity="0.35"/>
+<circle cx="187" cy="362" r="204" fill="#e051a7" opacity="0.45"/>
+<circle cx="208" cy="280" r="333" fill="#e051a7" opacity="0.25"/>
+<circle cx="501" cy="85" r="296" fill="#e051a7" opacity="0.35"/>
+</g>
+<g opacity="0.55" stroke="#ffffff" stroke-width="2" fill="none">
+<path d="M0 84 Q 450.0 105 900 84"/>
+<path d="M0 168 Q 450.0 127 900 168"/>
+<path d="M0 252 Q 450.0 248 900 252"/>
+<path d="M0 336 Q 450.0 314 900 336"/>
+</g>
+<g opacity="0.18"><rect x="0" y="231.00000000000003" width="900" height="189.0" fill="#000000"/></g>
+</svg>

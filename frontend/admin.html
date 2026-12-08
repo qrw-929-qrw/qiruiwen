@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<!-- 姓名：【戚瑞雯】 | 学号：【24002120520】 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QQ音乐后台管理</title>
+  <link rel="stylesheet" href="css/qiruiwen.css">
+</head>
+<body class="qrw_admin_body">
+  <div class="qrw_admin_wrap">
+    <div id="qrw_admin_login" class="qrw_admin_card" style="max-width:420px;margin:80px auto;padding:28px;">
+      <h2 style="margin:0 0 6px;font-size:22px;">后台管理登录</h2>
+      <p style="margin:0 0 22px;font-size:12px;color:#8a9099;">请使用管理员账号登录，未登录无法访问管理接口</p>
+      <div class="qrw_field">
+        <label for="qrw_admin_username">用户名</label>
+        <input id="qrw_admin_username" type="text" placeholder="admin">
+      </div>
+      <div class="qrw_field">
+        <label for="qrw_admin_password">密码</label>
+        <input id="qrw_admin_password" type="password" placeholder="请输入密码">
+      </div>
+      <button class="qrw_btn qrw_btn_primary qrw_btn_block" id="qrw_admin_login_btn">登录后台</button>
+      <p style="margin-top:14px;font-size:11px;color:#b0b6bd;text-align:center;">演示：admin / qrw123456</p>
+    </div>
+
+    <div id="qrw_admin_main" style="display:none;">
+      <div class="qrw_admin_head">
+        <div>
+          <h1>QQ音乐数据后台</h1>
+          <p>数据来源：MySQL qrw_qqmusic · 接口实时统计</p>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px;">
+          <a class="qrw_btn qrw_btn_ghost" href="index.html" style="height:34px;">返回前台</a>
+          <span id="qrw_admin_user" style="font-size:12px;color:#5b6470;"></span>
+          <button class="qrw_btn qrw_btn_ghost" id="qrw_admin_logout" style="height:34px;">退出</button>
+        </div>
+      </div>
+
+      <div class="qrw_admin_cards" id="qrw_stat_cards"></div>
+
+      <div class="qrw_charts">
+        <div class="qrw_chart_card">
+          <h3>各曲风歌曲数量（来自统计接口）</h3>
+          <canvas id="qrw_bar_canvas"></canvas>
+        </div>
+        <div class="qrw_chart_card">
+          <h3>播放量 TOP5</h3>
+          <canvas id="qrw_donut_canvas"></canvas>
+        </div>
+      </div>
+
+      <div class="qrw_admin_panel">
+        <div class="qrw_admin_panel_head">
+          <div class="qrw_admin_tabs">
+            <button class="qrw_admin_tab_active" data-qrw-entity="songs">歌曲管理</button>
+            <button data-qrw-entity="playlists">歌单管理</button>
+            <button data-qrw-entity="users">用户管理</button>
+          </div>
+          <div class="qrw_admin_tools">
+            <input id="qrw_admin_kw" type="search" placeholder="搜索关键字">
+            <button class="qrw_btn qrw_btn_primary" id="qrw_admin_add" style="height:34px;">新增</button>
+          </div>
+        </div>
+        <div style="overflow-x:auto;">
+          <table class="qrw_admin_table">
+            <thead id="qrw_table_head"></thead>
+            <tbody id="qrw_table_body"></tbody>
+          </table>
+        </div>
+        <div class="qrw_admin_pager">
+          <span id="qrw_admin_page_info">第 1 页</span>
+          <button id="qrw_admin_prev">上一页</button>
+          <button id="qrw_admin_next">下一页</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="qrw_modal" id="qrw_modal">
+    <div class="qrw_modal_box">
+      <h3 id="qrw_modal_title">编辑</h3>
+      <form id="qrw_modal_form"></form>
+      <div class="qrw_modal_actions">
+        <button class="qrw_btn qrw_btn_ghost" id="qrw_modal_cancel">取消</button>
+        <button class="qrw_btn qrw_btn_primary" id="qrw_modal_save">保存</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/qrw_common.js"></script>
+  <script src="js/qrw_admin.js"></script>
+</body>
+</html>

@@ -128,8 +128,63 @@ async function qrwInitPlayer() {
   }
 }
 
+function qrwBindSwipe() {
+  const qrwPage = document.getElementById('qrw_player_page');
+  let qrwStartX = 0, qrwStartY = 0, qrwActive = false;
+  const qrwMinDx = 80;   // 水平位移阈值
+  const qrwMaxDy = 60;   // 允许的纵向偏移（超过则当作纵向滚动）
+
+  function qrwDoSwipe() {
+    const qrwPlaylistId = 1;
+    qrwPage.style.transition = 'transform 0.28s ease-out, opacity 0.28s ease-out';
+    qrwPage.style.transform = 'translateX(-40%)';
+    qrwPage.style.opacity = '0';
+    setTimeout(() => {
+      window.location.href = 'detail.html?id=' + qrwPlaylistId;
+    }, 260);
+  }
+
+  // 统一的起点记录
+  function qrwOnStart(qrwX, qrwY) {
+    qrwStartX = qrwX; qrwStartY = qrwY; qrwActive = true;
+  }
+  function qrwOnMove(qrwX, qrwY) {
+    if (!qrwActive) return;
+    const qrwDx = qrwX - qrwStartX;
+    const qrwDy = Math.abs(qrwY - qrwStartY);
+    if (qrwDy > qrwMaxDy && Math.abs(qrwDx) < qrwDy) qrwActive = false;
+  }
+  function qrwOnEnd(qrwX, qrwY) {
+    if (!qrwActive) return;
+    const qrwDx = qrwX - qrwStartX;
+    const qrwDy = Math.abs(qrwY - qrwStartY);
+    qrwActive = false;
+    if (qrwDx < -qrwMinDx && qrwDy < qrwMaxDy) qrwDoSwipe();
+  }
+
+  // 手机 touch 事件
+  qrwPage.addEventListener('touchstart', (e) => {
+    if (e.touches.length !== 1) return;
+    qrwOnStart(e.touches[0].clientX, e.touches[0].clientY);
+  }, { passive: true });
+  qrwPage.addEventListener('touchmove', (e) => {
+    if (!qrwActive) return;
+    qrwOnMove(e.touches[0].clientX, e.touches[0].clientY);
+  }, { passive: true });
+  qrwPage.addEventListener('touchend', (e) => {
+    if (!qrwActive) return;
+    qrwOnEnd(e.changedTouches[0].clientX, e.changedTouches[0].clientY);
+  }, { passive: true });
+
+  // 电脑 mouse 事件（模拟左滑）
+  qrwPage.addEventListener('mousedown', (e) => qrwOnStart(e.clientX, e.clientY));
+  window.addEventListener('mousemove', (e) => { if (qrwActive) qrwOnMove(e.clientX, e.clientY); });
+  window.addEventListener('mouseup', (e) => { if (qrwActive) qrwOnEnd(e.clientX, e.clientY); });
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   qrwInitPlayer();
+  qrwBindSwipe();
 
   // 轻点唱片下方空白区域显示 / 隐藏歌词
   document.getElementById('qrw_lyric_toggle').addEventListener('click', () => {

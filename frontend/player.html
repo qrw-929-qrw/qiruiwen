@@ -82,7 +82,65 @@
     </div>
   </div>
 
-  <script src="js/qrw_common.js"></script>
-  <script src="js/qrw_player.js"></script>
+  <script src="js/qrw_common.js?v=20261208"></script>
+  <script src="js/qrw_player.js?v=20261208"></script>
+  <script>
+    // 姓名：【戚瑞雯】 | 学号：【24002120520】 | 时间：2026-12-08 | 大模型：DeepSeek-V4.1-Flash
+    // inline 版左滑手势（避开任何 JS 缓存）
+    document.addEventListener('DOMContentLoaded', function() {
+      var p = document.getElementById('qrw_player_page');
+      if (!p) { console.error('[swipe] #qrw_player_page not found'); return; }
+      console.log('[swipe] ✅ bound on', p);
+
+      var sx = 0, sy = 0, active = false;
+      var MIN_DX = 80, MAX_DY = 60;
+
+      function doSwipe() {
+        console.log('[swipe] 🎯 triggered → detail.html?songId=1');
+        p.style.transition = 'transform 0.28s ease-out, opacity 0.28s ease-out';
+        p.style.transform = 'translateX(-40%)';
+        p.style.opacity = '0';
+        setTimeout(function() {
+          window.location.href = 'detail.html?songId=1';
+        }, 260);
+      }
+
+      // touch（手机）
+      p.addEventListener('touchstart', function(e) {
+        if (e.touches.length !== 1) return;
+        sx = e.touches[0].clientX; sy = e.touches[0].clientY; active = true;
+      }, { passive: true });
+      p.addEventListener('touchmove', function(e) {
+        if (!active) return;
+        var dx = e.touches[0].clientX - sx, dy = Math.abs(e.touches[0].clientY - sy);
+        if (dy > MAX_DY && Math.abs(dx) < dy) active = false;
+      }, { passive: true });
+      p.addEventListener('touchend', function(e) {
+        if (!active) return;
+        var dx = e.changedTouches[0].clientX - sx, dy = Math.abs(e.changedTouches[0].clientY - sy);
+        active = false;
+        console.log('[swipe] touchend dx=' + dx + ' dy=' + dy);
+        if (dx < -MIN_DX && dy < MAX_DY) doSwipe();
+      }, { passive: true });
+
+      // mouse（电脑）
+      p.addEventListener('mousedown', function(e) {
+        sx = e.clientX; sy = e.clientY; active = true;
+        console.log('[swipe] mousedown at', sx, sy);
+      });
+      window.addEventListener('mousemove', function(e) {
+        if (!active) return;
+        var dx = e.clientX - sx, dy = Math.abs(e.clientY - sy);
+        if (dy > MAX_DY && Math.abs(dx) < dy) active = false;
+      });
+      window.addEventListener('mouseup', function(e) {
+        if (!active) return;
+        var dx = e.clientX - sx, dy = Math.abs(e.clientY - sy);
+        active = false;
+        console.log('[swipe] mouseup dx=' + dx + ' dy=' + dy, 'check:', dx < -MIN_DX && dy < MAX_DY ? 'PASS' : 'FAIL');
+        if (dx < -MIN_DX && dy < MAX_DY) doSwipe();
+      });
+    });
+  </script>
 </body>
 </html>

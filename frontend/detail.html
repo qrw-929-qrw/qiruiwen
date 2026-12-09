@@ -1,62 +1,190 @@
 <!DOCTYPE html>
-<!-- 姓名：【戚瑞雯】 | 学号：【24002120520】 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash -->
+<!-- 姓名：【戚瑞雯】 | 学号：【24002120520】 | 时间：2026-12-09 | 大模型：DeepSeek-V4.1-Flash -->
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>歌单详情 - QQ音乐</title>
-  <link rel="stylesheet" href="css/qiruiwen.css">
+  <title>歌曲详情 - QQ音乐</title>
+  <link rel="stylesheet" href="css/qiruiwen.css?v=20261209e">
 </head>
-<body>
-  <div class="qrw_page">
-    <header class="qrw_topbar">
-      <a class="qrw_back" href="list.html" data-qrw-icon="back"></a>
-      <h1 class="qrw_topbar_title">歌单</h1>
-      <span style="flex:1;"></span>
-      <button class="qrw_icon_btn" data-qrw-icon="share"></button>
+<body class="qrw_sd_body">
+  <div class="qrw_page qrw_sd_page">
+    <!-- 背景装饰：彩虹渐变 + 14颗大型模糊星星（对齐参考图彩虹渐变+多彩星形） -->
+    <div class="qrw_sd_bg">
+      <!-- 大型星星 -->
+      <svg class="qrw_sd_star qrw_sd_star_big qrw_sd_star_b1" viewBox="0 0 100 100"><polygon points="50,5 61,38 96,38 68,59 79,91 50,71 21,91 32,59 4,38 39,38" fill="rgba(255,220,235,0.9)"/></svg>
+      <svg class="qrw_sd_star qrw_sd_star_big qrw_sd_star_b2" viewBox="0 0 100 100"><polygon points="50,5 61,38 96,38 68,59 79,91 50,71 21,91 32,59 4,38 39,38" fill="rgba(200,230,255,0.85)"/></svg>
+      <svg class="qrw_sd_star qrw_sd_star_big qrw_sd_star_b3" viewBox="0 0 100 100"><polygon points="50,5 61,38 96,38 68,59 79,91 50,71 21,91 32,59 4,38 39,38" fill="rgba(255,240,200,0.8)"/></svg>
+      <svg class="qrw_sd_star qrw_sd_star_big qrw_sd_star_b4" viewBox="0 0 100 100"><polygon points="50,5 61,38 96,38 68,59 79,91 50,71 21,91 32,59 4,38 39,38" fill="rgba(220,240,220,0.8)"/></svg>
+      <!-- 中等星星 -->
+      <svg class="qrw_sd_star qrw_sd_star_mid qrw_sd_star_m1" viewBox="0 0 100 100"><polygon points="50,5 61,38 96,38 68,59 79,91 50,71 21,91 32,59 4,38 39,38" fill="rgba(180,220,255,0.9)"/></svg>
+      <svg class="qrw_sd_star qrw_sd_star_mid qrw_sd_star_m2" viewBox="0 0 100 100"><polygon points="50,5 61,38 96,38 68,59 79,91 50,71 21,91 32,59 4,38 39,38" fill="rgba(255,200,220,0.8)"/></svg>
+      <svg class="qrw_sd_star qrw_sd_star_mid qrw_sd_star_m3" viewBox="0 0 100 100"><polygon points="50,5 61,38 96,38 68,59 79,91 50,71 21,91 32,59 4,38 39,38" fill="rgba(255,255,255,0.75)"/></svg>
+      <svg class="qrw_sd_star qrw_sd_star_mid qrw_sd_star_m4" viewBox="0 0 100 100"><polygon points="50,5 61,38 96,38 68,59 79,91 50,71 21,91 32,59 4,38 39,38" fill="rgba(200,240,230,0.7)"/></svg>
+      <svg class="qrw_sd_star qrw_sd_star_mid qrw_sd_star_m5" viewBox="0 0 100 100"><polygon points="50,5 61,38 96,38 68,59 79,91 50,71 21,91 32,59 4,38 39,38" fill="rgba(255,220,180,0.8)"/></svg>
+      <!-- 小型星星 -->
+      <svg class="qrw_sd_star qrw_sd_star_sm qrw_sd_star_s1" viewBox="0 0 100 100"><polygon points="50,5 61,38 96,38 68,59 79,91 50,71 21,91 32,59 4,38 39,38" fill="rgba(230,200,255,0.7)"/></svg>
+      <svg class="qrw_sd_star qrw_sd_star_sm qrw_sd_star_s2" viewBox="0 0 100 100"><polygon points="50,5 61,38 96,38 68,59 79,91 50,71 21,91 32,59 4,38 39,38" fill="rgba(180,255,220,0.7)"/></svg>
+      <svg class="qrw_sd_star qrw_sd_star_sm qrw_sd_star_s3" viewBox="0 0 100 100"><polygon points="50,5 61,38 96,38 68,59 79,91 50,71 21,91 32,59 4,38 39,38" fill="rgba(255,255,200,0.8)"/></svg>
+      <svg class="qrw_sd_star qrw_sd_star_sm qrw_sd_star_s4" viewBox="0 0 100 100"><polygon points="50,5 61,38 96,38 68,59 79,91 50,71 21,91 32,59 4,38 39,38" fill="rgba(220,220,255,0.7)"/></svg>
+      <svg class="qrw_sd_star qrw_sd_star_sm qrw_sd_star_s5" viewBox="0 0 100 100"><polygon points="50,5 61,38 96,38 68,59 79,91 50,71 21,91 32,59 4,38 39,38" fill="rgba(255,200,200,0.7)"/></svg>
+    </div>
+
+    <!-- 顶栏：4个独立圆形磨砂按钮 -->
+    <header class="qrw_sd_top">
+      <a class="qrw_sd_top_btn" href="player.html?id=1" data-qrw-icon="down" data-qrw-size="22"></a>
+      <div class="qrw_sd_top_dots">
+        <i></i><i></i><i></i>
+      </div>
+      <button class="qrw_sd_top_btn" data-qrw-icon="tshirt" data-qrw-size="22"></button>
+      <button class="qrw_sd_top_btn" data-qrw-icon="share" data-qrw-size="22"></button>
     </header>
 
-    <section class="qrw_detail_head">
-      <div class="qrw_detail_bg"></div>
-      <div class="qrw_detail_inner">
-        <img class="qrw_detail_cover" id="qrw_detail_cover" src="images/qrw_playlist_01.svg" alt="">
-        <div class="qrw_detail_info">
-          <div class="qrw_detail_name" id="qrw_detail_name">正在加载…</div>
-          <div class="qrw_detail_author">
-            <img src="images/qrw_avatar_02.svg" alt="">
-            <span id="qrw_detail_creator">QQ音乐</span>
-          </div>
-          <div class="qrw_detail_stat" id="qrw_detail_stat">--</div>
+    <!-- 歌曲名：超粗黑体大字 -->
+    <h1 class="qrw_sd_name" id="qrw_sd_name">江南</h1>
+
+    <!-- 发行信息 -->
+    <div class="qrw_sd_sub">
+      <span id="qrw_sd_release">2004年06月04日发行</span>
+      <a class="qrw_sd_sub_link" href="#">歌曲详情 <span data-qrw-icon="right" data-qrw-size="12"></span></a>
+    </div>
+
+    <!-- 歌手 / 专辑 / 制作 信息（真头像，直接叠在背景上，无卡片） -->
+    <div class="qrw_sd_meta">
+      <div class="qrw_sd_meta_row">
+        <img class="qrw_sd_singer_avatar" src="images/qrw_avatar_01.svg" alt="歌手">
+        <div class="qrw_sd_meta_text">
+          <span class="qrw_sd_meta_label">歌手：</span>
+          <span class="qrw_sd_meta_val" id="qrw_sd_artist">林俊杰</span>
         </div>
       </div>
-      <div class="qrw_detail_actions">
-        <button class="qrw_btn qrw_btn_primary" id="qrw_play_all_btn">
-          <span data-qrw-icon="play" data-qrw-size="16"></span>播放全部
-        </button>
-        <button class="qrw_btn qrw_btn_ghost" id="qrw_collect_btn">
-          <span data-qrw-icon="heart" data-qrw-size="16"></span>收藏
-        </button>
+      <div class="qrw_sd_meta_row">
+        <img class="qrw_sd_album_cover" src="images/qrw_cover_01.svg" alt="专辑">
+        <div class="qrw_sd_meta_text">
+          <span class="qrw_sd_meta_label">专辑：</span>
+          <span class="qrw_sd_meta_val" id="qrw_sd_album">第二天堂</span>
+        </div>
       </div>
-      <p class="qrw_detail_desc" id="qrw_detail_desc"></p>
+      <div class="qrw_sd_meta_row">
+        <img class="qrw_sd_prod_avatar" src="images/qrw_avatar_02.svg" alt="制作">
+        <div class="qrw_sd_meta_text">
+          <span class="qrw_sd_meta_label">制作：</span>
+          <span class="qrw_sd_meta_val">作词：林秋离　作曲：林俊杰　编曲：...</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 数据 chips：2-2-1 三行排列（共5个） -->
+    <div class="qrw_sd_chips">
+      <div class="qrw_sd_chip">
+        <span data-qrw-icon="chart" data-qrw-size="14"></span>
+        44.1kHz 16bit
+      </div>
+      <div class="qrw_sd_chip">
+        <span data-qrw-icon="heart" data-qrw-size="14"></span>
+        <span id="qrw_sd_likes">50456</span>
+      </div>
+      <div class="qrw_sd_chip">
+        <span data-qrw-icon="headphones" data-qrw-size="14"></span>
+        <span id="qrw_sd_listening">10485</span>人在听
+      </div>
+      <div class="qrw_sd_chip">
+        传唱TOP100
+      </div>
+      <div class="qrw_sd_chip qrw_sd_chip_trophy">
+        <span data-qrw-icon="trophy" data-qrw-size="14"></span>
+        第四届全球华语歌曲排...
+      </div>
+    </div>
+
+    <!-- 歌手音效区块 -->
+    <section class="qrw_sd_section">
+      <div class="qrw_sd_section_head">
+        <h2 class="qrw_sd_section_title">歌手音效</h2>
+        <span data-qrw-icon="equalizer" data-qrw-size="20"></span>
+      </div>
+      <div class="qrw_sd_fx">
+        <img class="qrw_sd_fx_avatar" src="images/qrw_avatar_01.svg" alt="歌手头像">
+        <div class="qrw_sd_fx_info">
+          <div class="qrw_sd_fx_title">沉浸式感受<span id="qrw_sd_fx_artist">林俊杰</span>原声</div>
+          <div class="qrw_sd_fx_sub">98.0万人在用</div>
+        </div>
+        <button class="qrw_sd_btn_black">去使用</button>
+      </div>
     </section>
 
-    <div class="qrw_song_count" id="qrw_song_count">歌曲 <span>--</span></div>
-    <div class="qrw_song_list" id="qrw_song_list" style="margin:0 16px;"></div>
-
-    <section class="qrw_section">
-      <div class="qrw_section_head">
-        <h2 class="qrw_section_title">相关推荐</h2>
-        <a class="qrw_section_more" href="list.html">更多 <span data-qrw-icon="right"></span></a>
+    <!-- 歌曲介绍（无卡片，直接叠背景；标题行内有音符+问元宝圆按钮） -->
+    <section class="qrw_sd_section">
+      <div class="qrw_sd_article">
+        <div class="qrw_sd_article_head">
+          <h2 class="qrw_sd_article_title">《<span id="qrw_sd_article_song">江南</span>》把水乡揉进R&B里</h2>
+          <span class="qrw_sd_article_note" data-qrw-icon="musicnote" data-qrw-size="20"></span>
+          <button class="qrw_sd_ask_ai">
+            <span data-qrw-icon="chat" data-qrw-size="16"></span>
+            <span class="qrw_sd_ask_ai_text">问元宝</span>
+          </button>
+        </div>
+        <div class="qrw_sd_article_content">
+          <p class="qrw_sd_article_p">二十年前的水乡，被他写成了旋律。<span class="qrw_sd_droplet" data-qrw-icon="droplet" data-qrw-size="22"></span></p>
+          <p class="qrw_sd_article_p">你现在循环到的这首《<span id="qrw_sd_article_song2">江南</span>》，是林俊杰2004年6月发在第二张创作专辑《<span id="qrw_sd_article_album">第二天堂</span>》里的主打。往前...</p>
+        </div>
       </div>
-      <div class="qrw_scroll_x" id="qrw_related_box"></div>
     </section>
+
+    <!-- 歌曲成就勋章（三枚金属水晶勋章） -->
+    <section class="qrw_sd_section qrw_sd_medal_section">
+      <div class="qrw_sd_section_head">
+        <h2 class="qrw_sd_section_title">歌曲成就勋章</h2>
+        <a class="qrw_sd_section_more" href="#">全部成就 <span data-qrw-icon="right" data-qrw-size="12"></span></a>
+      </div>
+      <div class="qrw_sd_medals">
+        <!-- 左枚：紫色水晶 + lock锁 + 进度条 -->
+        <div class="qrw_sd_medal qrw_sd_medal_locked">
+          <div class="qrw_sd_medal_top qrw_sd_medal_crystal_purple">
+            <div class="qrw_sd_medal_star"></div>
+            <img class="qrw_sd_medal_avatar" src="images/qrw_avatar_01.svg" alt="林俊杰">
+          </div>
+          <div class="qrw_sd_medal_bottom">
+            <div class="qrw_sd_medal_name">江南</div>
+            <div class="qrw_sd_medal_sub">QQ音乐单曲综合成就达成</div>
+            <div class="qrw_sd_medal_bar"><div class="qrw_sd_medal_bar_inner"></div></div>
+            <div class="qrw_sd_medal_lock" data-qrw-icon="lock" data-qrw-size="16"></div>
+          </div>
+        </div>
+        <!-- 中枚：紫色激活 + "1亿" -->
+        <div class="qrw_sd_medal qrw_sd_medal_active">
+          <div class="qrw_sd_medal_top qrw_sd_medal_crystal_purple">
+            <div class="qrw_sd_medal_star"></div>
+            <img class="qrw_sd_medal_avatar" src="images/qrw_avatar_01.svg" alt="林俊杰">
+          </div>
+          <div class="qrw_sd_medal_bottom qrw_sd_medal_bottom_active">
+            <div class="qrw_sd_medal_name">江南</div>
+            <div class="qrw_sd_medal_sub_big">1亿</div>
+          </div>
+        </div>
+        <!-- 右枚：金色水晶 + "500000000" -->
+        <div class="qrw_sd_medal qrw_sd_medal_gold">
+          <div class="qrw_sd_medal_top qrw_sd_medal_crystal_gold">
+            <div class="qrw_sd_medal_star"></div>
+            <img class="qrw_sd_medal_avatar" src="images/qrw_avatar_01.svg" alt="林俊杰">
+          </div>
+          <div class="qrw_sd_medal_bottom qrw_sd_medal_bottom_gold">
+            <div class="qrw_sd_medal_name">江南</div>
+            <div class="qrw_sd_medal_sub_big">500000000</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div style="height: 60px;"></div>
   </div>
 
-  <div class="qrw_mini_player" style="display:none;">
+  <!-- 迷你播放器 -->
+  <div class="qrw_mini_player" id="qrw_mini_player">
     <div class="qrw_mini_left">
-      <img class="qrw_mini_cover" src="images/qrw_cover_01.svg" alt="封面">
+      <img class="qrw_mini_cover" id="qrw_sd_cover" src="images/qrw_cover_01.svg" alt="封面">
       <div class="qrw_mini_info">
-        <div class="qrw_mini_name">江南 - 林俊杰</div>
+        <div class="qrw_mini_name" id="qrw_sd_mini_name">江南 - 林俊杰</div>
         <div class="qrw_mini_artist">正在播放</div>
       </div>
     </div>
@@ -66,15 +194,7 @@
     </div>
   </div>
 
-  <nav class="qrw_tabbar">
-    <a href="index.html"><span data-qrw-icon="home"></span>首页</a>
-    <a href="video.html"><span data-qrw-icon="video"></span>视频</a>
-    <a href="search.html"><span data-qrw-icon="search"></span>搜索</a>
-    <a href="ai.html"><span data-qrw-icon="star"></span>星光</a>
-    <a href="profile.html"><span data-qrw-icon="user"></span>我的</a>
-  </nav>
-
-  <script src="js/qrw_common.js"></script>
-  <script src="js/qrw_detail.js"></script>
+  <script src="js/qrw_common.js?v=20261209d"></script>
+  <script src="js/qrw_detail.js?v=20261209b"></script>
 </body>
 </html>

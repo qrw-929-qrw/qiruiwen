@@ -11,7 +11,16 @@ qrwApp.use(cors());
 qrwApp.use(express.json());
 qrwApp.use(express.urlencoded({ extended: true }));
 
-qrwApp.use(express.static(path.join(__dirname, '../frontend')));
+qrwApp.use(express.static(path.join(__dirname, '../frontend'), {
+  maxAge: 0,
+  etag: false,
+  lastModified: false,
+  setHeaders: (res) => {
+    res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate, proxy-revalidate');
+    res.setHeader('Pragma', 'no-cache');
+    res.setHeader('Expires', '0');
+  }
+}));
 
 qrwApp.use('/api', (req, res, next) => {
   console.log(`[API] ${req.method} ${req.originalUrl}`);

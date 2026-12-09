@@ -46,7 +46,14 @@ const qrwIconPaths = {
   thumb: '<path d="M7 10v10H4V10z"/><path d="M7 10l4-6a2 2 0 0 1 2 2v3h5.2a2 2 0 0 1 2 2.4l-1.3 6A2 2 0 0 1 17 19H7z"/>',
   bell: '<path d="M12 4a5 5 0 0 1 5 5v4l2 3H5l2-3V9a5 5 0 0 1 5-5z"/><path d="M10 19a2 2 0 0 0 4 0"/>',
   sparkle: '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M18 16l.8 2.2L21 19l-2.2.8L18 22l-.8-2.2L15 19l2.2-.8z"/>',
-  bag: '<path d="M6 8h12l-1 12H7z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/><path d="M9 12v5M15 12v5"/>'
+  bag: '<path d="M6 8h12l-1 12H7z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/><path d="M9 12v5M15 12v5"/>',
+  trophy: '<path d="M6 4h12v4a6 6 0 0 1-12 0z"/><path d="M4 6h2M18 6h2"/><path d="M9 16h6l1 4H8z"/><path d="M7 20h10"/>',
+  lock: '<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.2" fill="currentColor"/>',
+  headphones: '<path d="M3 15v-2a9 9 0 0 1 18 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/>',
+  droplet: '<path d="M12 2s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/>',
+  chat: '<circle cx="12" cy="10" r="3.5" fill="currentColor" stroke="none"/><circle cx="6" cy="10" r="2.5" fill="currentColor" stroke="none"/><circle cx="18" cy="10" r="2.5" fill="currentColor" stroke="none"/><path d="M4 14c1.5 3 4.5 5 8 5s6.5-2 8-5"/>',
+  musicnote: '<path d="M12 3a4 4 0 0 1 4 4v9"/><circle cx="8" cy="18" r="3" fill="currentColor"/><path d="M16 7v11"/><circle cx="20" cy="15" r="3" fill="currentColor"/>',
+  equalizer: '<rect x="3" y="14" width="2.5" height="6" rx="1"/><rect x="7.5" y="8" width="2.5" height="12" rx="1"/><rect x="12" y="4" width="2.5" height="16" rx="1"/><rect x="16.5" y="10" width="2.5" height="10" rx="1"/><rect x="21" y="13" width="2.5" height="7" rx="1"/>'
 };
 
 function qrwIcon(qrwName, qrwSize = 20) {
@@ -87,7 +94,14 @@ async function qrwApi(qrwPath, qrwOptions = {}) {
   if (qrwToken) qrwHeaders.Authorization = 'Bearer ' + qrwToken;
   try {
     const qrwResp = await fetch('/api' + qrwPath, { ...qrwOptions, headers: qrwHeaders });
-    const qrwJson = await qrwResp.json();
+    const qrwText = await qrwResp.text();
+    let qrwJson;
+    try {
+      qrwJson = JSON.parse(qrwText);
+    } catch (qrwParseErr) {
+      console.error('[qrw_api_non_json]', qrwPath, qrwResp.status, qrwText.slice(0, 120));
+      throw new Error('接口返回的不是 JSON，请通过 http://localhost:8520 打开页面并确认后端已启动');
+    }
     console.log('[qrw_api]', qrwPath, qrwJson);
     if (qrwJson.code === 401) {
       qrwClearAuth();

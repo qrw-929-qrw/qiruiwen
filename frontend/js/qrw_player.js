@@ -161,3 +161,39 @@ document.addEventListener('DOMContentLoaded', () => {
     qrwRefreshProgress();
   });
 });
+
+// 播放页右滑进入歌曲详情页（兼容触屏与鼠标）
+document.addEventListener('DOMContentLoaded', function () {
+  var qrwPage = document.getElementById('qrw_player_page');
+  if (!qrwPage) return;
+  var qrwSx = 0;
+  var qrwSy = 0;
+  var qrwTracking = false;
+  function qrwBegin(qrwX, qrwY) {
+    qrwSx = qrwX;
+    qrwSy = qrwY;
+    qrwTracking = true;
+  }
+  function qrwFinish(qrwX, qrwY) {
+    if (!qrwTracking) return;
+    qrwTracking = false;
+    var qrwDx = qrwX - qrwSx;
+    var qrwDy = qrwY - qrwSy;
+    if (qrwDx > 80 && Math.abs(qrwDx) > Math.abs(qrwDy) * 1.5) {
+      var qrwSong = qrwGetCurrentSong();
+      window.location.href = 'song_detail.html' + (qrwSong ? '?id=' + qrwSong.qrw_id : '');
+    }
+  }
+  qrwPage.addEventListener('touchstart', function (qrwE) {
+    qrwBegin(qrwE.touches[0].clientX, qrwE.touches[0].clientY);
+  }, { passive: true });
+  qrwPage.addEventListener('touchend', function (qrwE) {
+    qrwFinish(qrwE.changedTouches[0].clientX, qrwE.changedTouches[0].clientY);
+  }, { passive: true });
+  qrwPage.addEventListener('mousedown', function (qrwE) {
+    qrwBegin(qrwE.clientX, qrwE.clientY);
+  });
+  window.addEventListener('mouseup', function (qrwE) {
+    qrwFinish(qrwE.clientX, qrwE.clientY);
+  });
+});

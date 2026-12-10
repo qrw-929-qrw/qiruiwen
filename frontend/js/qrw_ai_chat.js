@@ -1,6 +1,8 @@
 // 姓名：【戚瑞雯】 | 学号：【24002120520】 | 时间：2026-12-10 | 大模型：DeepSeek-V4.1-Flash
 // 元宝 AI 对话页：推荐卡片进入对话，调用后端 /api/ai/chat（已配置大模型时走 LLM）
 
+var qrwAcHistory = [];
+
 function qrwAcEscape(qrwText) {
   return String(qrwText).replace(/[&<>"']/g, function (qrwCh) {
     return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[qrwCh];
@@ -15,6 +17,7 @@ function qrwAcShowChat() {
 
 // 回到推荐态
 function qrwAcReset() {
+  qrwAcHistory = [];
   document.getElementById('qrw_ac_chat').innerHTML = '';
   document.getElementById('qrw_ac_chat').style.display = 'none';
   document.getElementById('qrw_ac_body').style.display = '';
@@ -56,10 +59,12 @@ async function qrwAcSend(qrwText) {
   qrwAcAppend('user', qrwMessage);
   var qrwLoading = qrwAcAppend('bot', '正在想…');
   try {
-    var qrwData = await qrwApi('/ai/chat', { method: 'POST', body: JSON.stringify({ qrw_message: qrwMessage }) });
+    var qrwData = await qrwApi('/ai/chat', { method: 'POST', body: JSON.stringify({ qrw_message: qrwMessage, qrw_history: qrwAcHistory }) });
     console.log('元宝回复：', qrwData);
     qrwLoading.remove();
     qrwAcAppend('bot', qrwData.qrw_reply, qrwData.qrw_songs || []);
+    qrwAcHistory.push({ role: 'user', content: qrwMessage }, { role: 'assistant', content: qrwData.qrw_reply });
+    if (qrwAcHistory.length > 10) qrwAcHistory = qrwAcHistory.slice(-10);
   } catch (qrwErr) {
     console.error('AI 对话失败：', qrwErr);
     qrwLoading.remove();

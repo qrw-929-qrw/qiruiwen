@@ -390,3 +390,37 @@
   }
 }
 ```
+
+## /api/ai/chat（2026-12-10 更新）
+
+- **接口路径**：`/api/ai/chat`
+- **HTTP 方法**：POST
+- **请求参数**：
+
+```json
+{
+  "qrw_message": "推荐几首安静的歌",
+  "qrw_history": [
+    { "role": "user", "content": "在干嘛" },
+    { "role": "assistant", "content": "在等你点歌呀" }
+  ]
+}
+```
+
+`qrw_history` 可选，最多取最近 6 条，用于多轮对话。
+
+- **响应格式**：
+
+```json
+{
+  "code": 0,
+  "msg": "操作成功",
+  "data": {
+    "qrw_reply": "想听安静一点的，我给你挑三首……",
+    "qrw_songs": [],
+    "qrw_source": "llm"
+  }
+}
+```
+
+- **修改时间**：2026-12-10

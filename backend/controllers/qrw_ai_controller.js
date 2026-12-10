@@ -35,17 +35,33 @@ async function qrwChat(req, res) {
     if (qrwConfig.llm.apiKey && qrwConfig.llm.baseUrl && qrwConfig.llm.model) {
       const qrwCandidates = await qrwSongModel.qrwSongHot(8);
       const qrwSongText = qrwCandidates.map((qrwItem) => `${qrwItem.qrw_song_name}-${qrwItem.qrw_artist_name}`).join('；');
-      const qrwPrompt = `你是QQ音乐AI音乐助手。用户说：${qrwMessage}。候选歌曲：${qrwSongText}。请推荐1-3首候选中的歌，并说明理由，80字以内。`;
+      const qrwSystem = `你是QQ音乐里的AI音乐助手「元宝」，说话自然、亲切，像懂音乐的朋友在聊天。`
+        + `候选歌曲：${qrwSongText}。`
+        + `规则：`
+        + `1. 用户想听歌或描述场景时，先用一句话共情或描绘氛围，再从候选里推荐2-3首，每首都说明歌手、听感特点和适合的时刻，最后给一句收听建议或自然反问。`
+        + `2. 用户闲聊或提问时，像朋友一样认真回应，可以补充一个音乐相关的小观点或冷知识，再自然反问一句。`
+        + `3. 回复写3-6句话，150-300字，可以换行分段，语气口语化，不要只回一句，不要用 Markdown 列表或分点罗列。`;
+      const qrwHistory = Array.isArray(req.body.qrw_history) ? req.body.qrw_history.slice(-6) : [];
+      const qrwMessages = [{ role: 'system', content: qrwSystem }];
+      qrwHistory.forEach((qrwItem) => {
+        if (qrwItem && (qrwItem.role === 'user' || qrwItem.role === 'assistant') && typeof qrwItem.content === 'string') {
+          qrwMessages.push({ role: qrwItem.role, content: qrwItem.content.slice(0, 300) });
+        }
+      });
+      qrwMessages.push({ role: 'user', content: qrwMessage });
       try {
         const qrwResp = await fetch(`${qrwConfig.llm.baseUrl.replace(/\/$/, '')}/chat/completions`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${qrwConfig.llm.apiKey}` },
-          body: JSON.stringify({ model: qrwConfig.llm.model, messages: [{ role: 'user', content: qrwPrompt }], temperature: 0.7 }),
-          signal: AbortSignal.timeout(9000)
+          body: JSON.stringify({ model: qrwConfig.llm.model, messages: qrwMessages, temperature: 0.85, max_tokens: 700 }),
+          signal: AbortSignal.timeout(45000)
         });
         const qrwJson = await qrwResp.json();
         const qrwReply = qrwJson?.choices?.[0]?.message?.content;
-        if (qrwReply) return qrwOk(res, { qrw_reply: qrwReply, qrw_songs: qrwCandidates.slice(0, 3), qrw_source: 'llm' });
+        if (qrwReply) {
+          const qrwSongs = /推荐|歌单|来点|想听|适合|助眠|提神|安静|通勤|运动/.test(qrwMessage) ? qrwCandidates.slice(0, 3) : [];
+          return qrwOk(res, { qrw_reply: qrwReply, qrw_songs: qrwSongs, qrw_source: 'llm' });
+        }
       } catch (qrwLlmErr) {
         console.error('LLM 调用失败，降级为本地推荐：', qrwLlmErr.message);
       }

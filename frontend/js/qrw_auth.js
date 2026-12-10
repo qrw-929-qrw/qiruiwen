@@ -17,7 +17,7 @@ function qrwBindLogin() {
     const qrwPassword = document.getElementById('qrw_password').value;
     let qrwValid = qrwSetError('qrw_username_error', qrwUsername ? '' : '请输入用户名');
     qrwValid = qrwSetError('qrw_password_error', qrwPassword.length >= 6 ? '' : '密码至少 6 位') && qrwValid;
-    if (!qrwValid) return;
+    if (!qrwValid) { qrwToast('请检查用户名和密码'); return; }
 
     try {
       const qrwData = await qrwApi('/user/login', {
@@ -46,7 +46,7 @@ function qrwBindLoginSheet() {
   document.getElementById('qrw_wx_login').addEventListener('click', qrwOpen);
   document.getElementById('qrw_lg_close').addEventListener('click', qrwClose);
   qrwMask.addEventListener('click', (qrwEvent) => { if (qrwEvent.target === qrwMask) qrwClose(); });
-  document.getElementById('qrw_phone_login').addEventListener('click', () => qrwToast('演示项目请使用账号密码登录'));
+  document.getElementById('qrw_phone_login').addEventListener('click', qrwOpen);
   document.getElementById('qrw_scan_login').addEventListener('click', () => qrwToast('演示项目暂未开通扫码登录'));
   document.getElementById('qrw_lg_check').addEventListener('click', (qrwEvent) => {
     qrwEvent.currentTarget.classList.toggle('qrw_lg_check_on');

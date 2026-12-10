@@ -28,7 +28,7 @@ function qrwBindLogin() {
       qrwSetUser(qrwData.qrw_user);
       qrwToast('登录成功');
       setTimeout(() => {
-        window.location.href = qrwData.qrw_user.qrw_role === 'admin' ? 'admin.html' : 'profile.html';
+        window.location.href = 'profile.html';
       }, 600);
     } catch (qrwErr) {
       qrwSetError('qrw_password_error', qrwErr.message);

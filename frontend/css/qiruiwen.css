@@ -1274,10 +1274,10 @@ img { display: block; }
 .qrw_pf_days span { font-size: 9px; }
 
 /* 快捷入口 */
-.qrw_pf_entries { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 16px 10px 6px; background: #fff; margin: 10px 12px 0; border-radius: 16px; }
-.qrw_pf_entry { display: flex; flex-direction: column; align-items: center; gap: 4px; color: #17191c; }
+.qrw_pf_entries { display: flex; gap: 6px; padding: 16px 10px 6px; background: #fff; margin: 10px 12px 0; border-radius: 16px; }
+.qrw_pf_entry { flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 4px; color: #17191c; }
 .qrw_pf_entry i { display: flex; color: #2b2e33; }
-.qrw_pf_entry b { font-size: 16px; font-weight: 600; }
+.qrw_pf_entry b { min-height: 22px; font-size: 16px; font-weight: 600; line-height: 22px; }
 .qrw_pf_entry span { font-size: 10.5px; color: #8a9099; }
 
 /* 通用白色区块 */

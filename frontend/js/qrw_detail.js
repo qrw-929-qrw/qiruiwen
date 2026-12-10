@@ -68,4 +68,12 @@ async function qrwLoadDetail() {
   }
 }
 
-document.addEventListener('DOMContentLoaded', qrwLoadDetail);
+document.addEventListener('DOMContentLoaded', () => {
+  const qrwBack = document.getElementById('qrw_detail_back');
+  if (qrwBack) qrwBack.addEventListener('click', (qrwEvent) => {
+    qrwEvent.preventDefault();
+    if (history.length > 1) history.back();
+    else window.location.href = 'index.html';
+  });
+  qrwLoadDetail();
+});

@@ -200,3 +200,14 @@ INSERT INTO qrw_playlist_song (qrw_playlist_id, qrw_song_id, qrw_sort) VALUES
 ### 2026-12-04 14:02　表清单补充
 
 - `qrw_playlist_song`：歌单与歌曲的多对多关联表，共 64 条测试数据（每个歌单 8-9 首）。
+
+### 2026-12-10 20:10　首页歌单卡与歌单详情页数据对齐
+
+- 首页轮播四张歌单卡改为跳转歌单详情页，同步更新 1~4 号歌单的展示信息：
+
+```sql
+UPDATE qrw_playlist SET qrw_playlist_name='For You', qrw_cover_url='images/qrw_cover_06.svg', qrw_description='热门好歌立刻追，每天为你更新精选歌单', qrw_tag='推荐' WHERE qrw_id=1;
+UPDATE qrw_playlist SET qrw_playlist_name='Daily 30', qrw_cover_url='images/qrw_cover_10.svg', qrw_description='解读你的今日歌单，每天更新30首私人推荐', qrw_tag='私人' WHERE qrw_id=2;
+UPDATE qrw_playlist SET qrw_playlist_name='Mojito', qrw_cover_url='images/qrw_cover_12.svg', qrw_description='夏日特调微醺歌单，一杯 Mojito 的松弛感', qrw_tag='夏日' WHERE qrw_id=3;
+UPDATE qrw_playlist SET qrw_playlist_name='热歌榜', qrw_cover_url='images/qrw_cover_15.svg', qrw_description='当下最火都在这，实时更新华语热歌', qrw_tag='热歌' WHERE qrw_id=4;
+```

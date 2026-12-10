@@ -1362,3 +1362,80 @@ img { display: block; }
 /* 底部导航激活色（我的页）—— nav 是 .qrw_page 兄弟节点，必须用修饰类 */
 .qrw_pf_tabbar a.qrw_tab_active { color: #101216; }
 .qrw_pf_tabbar a.qrw_tab_active svg { fill: #101216; stroke: #101216; }
+
+/* ===== 我的页：未登录视图（按参考图 1:1） ===== */
+.qrw_pfg { padding: 8px 12px 0; }
+.qrw_pfg_card { background: #fff; border-radius: 16px; padding: 16px 14px 12px; }
+.qrw_pfg_loginrow { display: flex; align-items: center; gap: 12px; padding-bottom: 14px; border-bottom: 1px dashed #e5e6ea; }
+.qrw_pfg_loginbtn { display: inline-flex; align-items: center; gap: 6px; height: 44px; padding: 0 22px; border-radius: 22px; background: linear-gradient(90deg, #2fe08d, #22d67f); color: #0d2417; font-size: 15px; font-weight: 700; flex: none; }
+.qrw_pfg_logintip { min-width: 0; font-size: 12px; color: #7c8088; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.qrw_pfg_coin { margin-left: auto; flex: none; display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 11px; color: #6c7078; }
+.qrw_pfg_coin em { position: relative; width: 24px; height: 24px; border-radius: 50%; background: linear-gradient(135deg, #ffd76a, #ffb020); color: #8a5a00; font-style: normal; font-weight: 700; display: flex; align-items: center; justify-content: center; font-size: 13px; }
+.qrw_pfg_coin em::after { content: ''; position: absolute; right: -9px; top: 2px; width: 16px; height: 16px; border-radius: 50%; background: #fdf0d2; }
+.qrw_pfg_memberrow { display: flex; align-items: center; gap: 8px; padding-top: 14px; }
+.qrw_pfg_memberrow b { display: flex; align-items: center; gap: 2px; font-size: 18px; font-weight: 800; color: #101216; }
+.qrw_pfg_memberrow b svg { color: #101216; }
+.qrw_pfg_membertag { font-size: 12px; color: #8a8f99; }
+.qrw_pfg_open { height: 26px; padding: 0 12px; border-radius: 13px; background: #31d98a; color: #101216; font-size: 12px; font-weight: 600; display: inline-flex; align-items: center; }
+.qrw_pfg_sale { position: relative; margin: 12px 0 0; padding: 12px 14px; border-radius: 12px; background: linear-gradient(100deg, #fdf0cf, #f8dfa4 58%, #f6d38c); display: flex; align-items: center; justify-content: space-between; overflow: hidden; }
+.qrw_pfg_sale::after { content: ''; position: absolute; right: 74px; top: -18px; width: 92px; height: 92px; border-radius: 50%; background: rgba(255, 255, 255, 0.35); }
+.qrw_pfg_sale_text { position: relative; z-index: 1; }
+.qrw_pfg_sale_text span { display: block; font-size: 11px; color: #7a5a1c; }
+.qrw_pfg_sale_text b { font-size: 19px; font-weight: 800; color: #5f4310; letter-spacing: 0.5px; }
+.qrw_pfg_sale_btn { position: relative; z-index: 1; background: #6b4a22; color: #ffe9bd; font-size: 12px; font-weight: 600; padding: 8px 15px; border-radius: 17px; }
+.qrw_pfg_sale_close { position: absolute; right: 6px; top: 3px; font-style: normal; font-size: 14px; color: rgba(0, 0, 0, 0.3); z-index: 1; }
+.qrw_pfg_stats { display: grid; grid-template-columns: repeat(4, 1fr); padding: 22px 0 0; }
+.qrw_pfg_stats a { display: flex; flex-direction: column; align-items: center; gap: 11px; color: #101216; font-size: 13px; }
+.qrw_pfg_stats b { display: flex; align-items: baseline; gap: 3px; font-size: 13px; font-weight: 500; color: #101216; }
+.qrw_pfg_stats b em { font-style: normal; font-size: 12px; font-weight: 400; color: #101216; }
+.qrw_pfg_sec { margin-top: 20px; }
+.qrw_pfg_sechead { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.qrw_pfg_sechead h2 { margin: 0; font-size: 19px; font-weight: 800; color: #101216; }
+.qrw_pfg_sechead > span { display: flex; color: #b6bac0; }
+.qrw_pfg_headicons { display: flex; align-items: center; gap: 18px; color: #404348; }
+.qrw_pfg_covers { position: relative; display: block; width: 150px; height: 132px; }
+.qrw_pfg_covers img { position: absolute; top: 0; left: 0; width: 128px; height: 128px; border-radius: 14px; object-fit: cover; z-index: 2; }
+.qrw_pfg_covers img:nth-of-type(2) { left: 24px; width: 118px; height: 118px; top: 7px; z-index: 1; opacity: 0.95; }
+.qrw_pfg_covers em { position: absolute; left: 8px; bottom: 10px; width: 26px; height: 26px; border-radius: 50%; background: rgba(0, 0, 0, 0.42); color: #fff; display: flex; align-items: center; justify-content: center; }
+.qrw_pfg_recent p { margin: 9px 0 0; }
+.qrw_pfg_recent p b { display: block; font-size: 14px; font-weight: 600; color: #101216; }
+.qrw_pfg_recent p span { font-size: 12px; color: #8a8f99; }
+.qrw_pfg_plhead { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.qrw_pfg_plhead > div:first-child { display: flex; align-items: baseline; gap: 16px; }
+.qrw_pfg_plhead span { font-size: 17px; color: #8a8f99; }
+.qrw_pfg_plhead b { font-size: 19px; font-weight: 800; color: #101216; }
+.qrw_pfg_plicons { display: flex; align-items: center; gap: 13px; color: #3c3f44; }
+.qrw_pfg_plcard { display: flex; align-items: center; gap: 12px; background: #fff; border-radius: 14px; padding: 14px; font-size: 13px; color: #3c3f44; }
+.qrw_pfg_plheart { width: 52px; height: 52px; border-radius: 12px; background: #f7f8fa; display: flex; align-items: center; justify-content: center; color: #17191c; }
+.qrw_pfg_hotscroll { display: flex; gap: 12px; overflow-x: auto; margin: 0 -12px; padding: 0 12px 4px; scrollbar-width: none; }
+.qrw_pfg_hotscroll::-webkit-scrollbar { display: none; }
+.qrw_pfg_hot { flex: none; width: 150px; }
+.qrw_pfg_hot_img { position: relative; display: block; width: 150px; height: 150px; border-radius: 12px; overflow: hidden; background: #ddd; }
+.qrw_pfg_hot_img img { width: 100%; height: 100%; object-fit: cover; }
+.qrw_pfg_hot_img b { position: absolute; right: 7px; bottom: 6px; color: #fff; font-size: 11px; font-weight: 600; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55); }
+.qrw_pfg_hot p { margin: 8px 0 0; font-size: 13px; color: #101216; }
+.qrw_pfg_recscroll { display: flex; gap: 10px; overflow-x: auto; margin: 0 -12px; padding: 0 12px 4px; scrollbar-width: none; }
+.qrw_pfg_recscroll::-webkit-scrollbar { display: none; }
+.qrw_pfg_rec { flex: none; width: 172px; background: #fff; border-radius: 14px; overflow: hidden; padding-top: 12px; }
+.qrw_pfg_rec h3 { margin: 0; padding: 0 10px; font-size: 15px; font-weight: 800; color: #101216; text-align: center; }
+.qrw_pfg_rec img { display: block; width: 104px; height: 104px; margin: 10px auto 12px; border-radius: 8px; object-fit: cover; }
+.qrw_pfg_rec_bottom { min-height: 88px; padding: 12px 10px; text-align: center; }
+.qrw_pfg_rec_bottom b { display: block; font-size: 14px; font-weight: 700; color: #101216; }
+.qrw_pfg_rec_bottom span { display: block; margin-top: 6px; font-size: 11px; line-height: 1.5; color: #454a52; }
+.qrw_pfg_rec_orange { background: #f0a468; }
+.qrw_pfg_rec_teal { background: #5cc6b5; }
+.qrw_pfg_rec_blue { background: #8fb6e8; }
+
+/* 未登录态顶部栏 */
+.qrw_pfg_pill_mag { display: none; }
+.qrw_pfg_pill_guest { display: none; }
+.qrw_pf_guest_mode .qrw_pf_logo { display: none; }
+.qrw_pf_guest_mode .qrw_pf_top { background: #f2f3f5; padding-top: 12px; }
+.qrw_pf_guest_mode .qrw_pf_pill { background: #e8eaee; }
+.qrw_pf_guest_mode .qrw_pfg_pill_mag { display: flex; }
+.qrw_pf_guest_mode .qrw_pfg_pill_logged { display: none; }
+.qrw_pf_guest_mode .qrw_pfg_pill_guest { display: block; color: #9aa0a7; font-weight: 400; }
+.qrw_pf_guest_mode .qrw_pf_iconbtn em { display: none; }
+
+/* 自定义布局按钮：居中胶囊 */
+.qrw_pf_custom { width: fit-content; margin: 16px auto 0; padding: 9px 22px; border-radius: 20px; }

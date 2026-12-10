@@ -13,7 +13,11 @@
     <!-- 顶部栏 -->
     <header class="qrw_pf_top">
       <a class="qrw_pf_logo" href="index.html" aria-label="QQ音乐"><span data-qrw-icon="music" data-qrw-size="18"></span></a>
-      <a class="qrw_pf_pill" href="search.html"><b>10000小时</b></a>
+      <a class="qrw_pf_pill" href="search.html">
+        <span class="qrw_pfg_pill_mag" data-qrw-icon="search" data-qrw-size="15"></span>
+        <b class="qrw_pfg_pill_logged">10000小时</b>
+        <b class="qrw_pfg_pill_guest">江南怎么把水乡揉进R...</b>
+      </a>
       <div class="qrw_pf_icons">
         <span class="qrw_pf_iconbtn">
           <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5.5" width="16" height="15" rx="2.5"/><path d="M8 3.5v4M16 3.5v4M4 10h16"/><path d="m9 15 2 2 4-4"/></svg>
@@ -50,22 +54,122 @@
       </div>
     </section>
 
-    <!-- 未登录占位 -->
-    <section class="qrw_pf_guest" id="qrw_pf_guest" style="display:none;">
-      <div class="qrw_pf_guest_avatar">
-        <span data-qrw-icon="user" data-qrw-size="34"></span>
+    <!-- 未登录视图 -->
+    <section class="qrw_pfg" id="qrw_pf_guest" style="display:none;">
+      <!-- 登录卡 -->
+      <div class="qrw_pfg_card">
+        <div class="qrw_pfg_loginrow">
+          <a class="qrw_pfg_loginbtn" href="login.html"><span data-qrw-icon="user" data-qrw-size="18"></span>立即登录</a>
+          <span class="qrw_pfg_logintip">登录云同步个…</span>
+          <a class="qrw_pfg_coin" href="login.html"><em>¥</em>领现金<span data-qrw-icon="right" data-qrw-size="11"></span></a>
+        </div>
+        <div class="qrw_pfg_memberrow">
+          <b>会员中心<span data-qrw-icon="right" data-qrw-size="13"></span></b>
+          <span class="qrw_pfg_membertag">查看会员权益</span>
+          <a class="qrw_pfg_open" href="login.html">去开通</a>
+        </div>
       </div>
-      <div class="qrw_pf_guest_info">
-        <b>登录</b>
-        <span>登录后可同步歌单、收藏、最近播放</span>
+
+      <!-- 限时秒杀 -->
+      <div class="qrw_pfg_sale">
+        <div class="qrw_pfg_sale_text"><span>hi~</span><b>限时秒杀　低至5折</b></div>
+        <a class="qrw_pfg_sale_btn" href="login.html">立即购买</a>
+        <i class="qrw_pfg_sale_close">×</i>
       </div>
-      <div class="qrw_pf_guest_btns">
-        <a class="qrw_pf_guest_primary" href="login.html">立即登录</a>
+
+      <!-- 快捷入口 -->
+      <div class="qrw_pfg_stats">
+        <a href="login.html">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M12 20.5S3.5 15.4 3.5 9.3A4.8 4.8 0 0 1 12 6.2a4.8 4.8 0 0 1 8.5 3.1c0 6.1-8.5 11.2-8.5 11.2Z"/></svg>
+          <b>收藏</b>
+        </a>
+        <a href="login.html">
+          <svg viewBox="0 0 24 24" width="26" height="26"><circle cx="12" cy="12" r="10.5" fill="#17191c"/><path d="M12 6.5v7m0 0 3-3m-3 3-3-3M7 17.5h10" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <b>本地 <em>1</em></b>
+        </a>
+        <a href="login.html">
+          <svg viewBox="0 0 24 24" width="26" height="26"><circle cx="12" cy="12" r="10.5" fill="#17191c"/><path d="M8 9.5v5M12 7.5v9M16 9.5v5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <b>精彩待收听</b>
+        </a>
+        <a href="login.html">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M6 8h12l-.8 12.2a1.8 1.8 0 0 1-1.8 1.7H8.6a1.8 1.8 0 0 1-1.8-1.7L6 8Z"/><path d="M9 8a3 3 0 0 1 6 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <b>已购</b>
+        </a>
       </div>
-      <div class="qrw_pf_guest_meta">
-        <div><b>0</b><span>收藏</span></div>
-        <div><b>0</b><span>歌单</span></div>
-        <div><b>0</b><span>最近播放</span></div>
+
+      <!-- 最近播放 -->
+      <div class="qrw_pfg_sec">
+        <div class="qrw_pfg_sechead"><h2>最近播放</h2><span data-qrw-icon="right" data-qrw-size="17"></span></div>
+        <a class="qrw_pfg_recent" href="login.html">
+          <span class="qrw_pfg_covers">
+            <img src="images/qrw_cover_13.svg" alt="">
+            <img src="images/qrw_cover_08.svg" alt="">
+            <em data-qrw-icon="play" data-qrw-size="12"></em>
+          </span>
+          <p><b>已播歌曲</b><span>1929首</span></p>
+        </a>
+      </div>
+
+      <!-- 歌单 -->
+      <div class="qrw_pfg_sec">
+        <div class="qrw_pfg_plhead">
+          <div><span>自建歌单</span><b>收藏歌单</b></div>
+          <div class="qrw_pfg_plicons">
+            <span data-qrw-icon="plus" data-qrw-size="20"></span>
+            <span data-qrw-icon="share" data-qrw-size="18"></span>
+            <span data-qrw-icon="right" data-qrw-size="16"></span>
+          </div>
+        </div>
+        <a class="qrw_pfg_plcard" href="login.html">
+          <span class="qrw_pfg_plheart" data-qrw-icon="heart" data-qrw-size="22"></span>
+          登录查看收藏歌单
+        </a>
+      </div>
+
+      <!-- 大家都爱听 -->
+      <div class="qrw_pfg_sec">
+        <div class="qrw_pfg_sechead">
+          <h2>大家都爱听</h2>
+          <div class="qrw_pfg_headicons">
+            <span data-qrw-icon="refresh" data-qrw-size="17"></span>
+            <span data-qrw-icon="close" data-qrw-size="16"></span>
+          </div>
+        </div>
+        <div class="qrw_pfg_hotscroll">
+          <a class="qrw_pfg_hot" href="login.html">
+            <span class="qrw_pfg_hot_img"><img src="images/qrw_cover_08.svg" alt=""><b>1863.4W</b></span>
+            <p>飙升榜</p>
+          </a>
+          <a class="qrw_pfg_hot" href="login.html">
+            <span class="qrw_pfg_hot_img"><img src="images/qrw_cover_13.svg" alt=""><b>940W</b></span>
+            <p>新歌榜</p>
+          </a>
+          <a class="qrw_pfg_hot" href="login.html">
+            <span class="qrw_pfg_hot_img"><img src="images/qrw_playlist_02.svg" alt=""><b>1.2亿</b></span>
+            <p>热歌榜</p>
+          </a>
+        </div>
+      </div>
+
+      <!-- 推荐 -->
+      <div class="qrw_pfg_sec">
+        <div class="qrw_pfg_recscroll">
+          <a class="qrw_pfg_rec" href="login.html">
+            <h3>听到更多流行趋势</h3>
+            <img src="images/qrw_playlist_04.svg" alt="">
+            <div class="qrw_pfg_rec_bottom qrw_pfg_rec_orange"><b>欧美流行</b><span>从《A Thousand Years》听起欧美旋律</span></div>
+          </a>
+          <a class="qrw_pfg_rec" href="login.html">
+            <h3>学习工作提效必备</h3>
+            <img src="images/qrw_cover_06.svg" alt="">
+            <div class="qrw_pfg_rec_bottom qrw_pfg_rec_teal"><b>深度专注</b><span>伴着舒缓旋律迈入专注时刻</span></div>
+          </a>
+          <a class="qrw_pfg_rec" href="login.html">
+            <h3>享受夜晚的松弛</h3>
+            <img src="images/qrw_cover_09.svg" alt="">
+            <div class="qrw_pfg_rec_bottom qrw_pfg_rec_blue"><b>夜晚放松</b><span>把一天的疲惫交给音乐</span></div>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -105,7 +209,7 @@
     </section>
 
     <!-- AI 内容 -->
-    <section class="qrw_pf_plblock">
+    <section class="qrw_pf_plblock qrw_pf_logged_only">
       <div class="qrw_me_pl_head">
         <div class="qrw_me_pl_tabs">
           <button class="qrw_me_pl_tab qrw_me_pl_tab_active">AI作歌</button>
@@ -128,7 +232,7 @@
     </section>
 
     <!-- 听歌报告 -->
-    <section class="qrw_pf_block">
+    <section class="qrw_pf_block qrw_pf_logged_only">
       <div class="qrw_pf_block_head"><h2>听歌报告</h2><a href="profile.html"><span data-qrw-icon="right" data-qrw-size="16"></span></a></div>
       <div class="qrw_pf_report_card">
         <div class="qrw_pf_report_top">
@@ -172,7 +276,7 @@
     </section>
 
     <!-- 会员权益报告 -->
-    <section class="qrw_pf_block">
+    <section class="qrw_pf_block qrw_pf_logged_only">
       <div class="qrw_pf_block_head"><h2>会员权益报告</h2><a href="profile.html"><span data-qrw-icon="right" data-qrw-size="16"></span></a></div>
       <div class="qrw_pf_vip_card">
         <div class="qrw_pf_vip_head">
@@ -201,7 +305,7 @@
     </section>
 
     <!-- 大家都爱听 -->
-    <section class="qrw_pf_block">
+    <section class="qrw_pf_block qrw_pf_logged_only">
       <div class="qrw_pf_block_head">
         <h2>大家都爱听</h2>
         <div class="qrw_pf_head_icons">

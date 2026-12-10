@@ -51,7 +51,9 @@ async function qrwRenderProfile() {
   const qrwPls = document.getElementById('qrw_pf_playlists');
 
   if (!qrwToken || !qrwUser) {
-    // 未登录：显示登录占位，隐藏个性化区块
+    // 未登录：显示未登录视图，隐藏个性化区块
+    document.body.classList.add('qrw_pf_guest_mode');
+    document.querySelectorAll('.qrw_pf_logged_only').forEach((qrwEl) => { qrwEl.style.display = 'none'; });
     if (qrwLoggedCard) qrwLoggedCard.style.display = 'none';
     if (qrwGuestCard) qrwGuestCard.style.display = 'block';
     if (qrwEntries) qrwEntries.style.display = 'none';
@@ -61,6 +63,8 @@ async function qrwRenderProfile() {
   }
 
   // 已登录
+  document.body.classList.remove('qrw_pf_guest_mode');
+  document.querySelectorAll('.qrw_pf_logged_only').forEach((qrwEl) => { qrwEl.style.display = 'block'; });
   if (qrwLoggedCard) qrwLoggedCard.style.display = 'block';
   if (qrwGuestCard) qrwGuestCard.style.display = 'none';
   if (qrwEntries) qrwEntries.style.display = 'flex';

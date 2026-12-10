@@ -87,7 +87,12 @@ async function qrwApi(qrwPath, qrwOptions = {}) {
   if (qrwToken) qrwHeaders.Authorization = 'Bearer ' + qrwToken;
   try {
     const qrwResp = await fetch('/api' + qrwPath, { ...qrwOptions, headers: qrwHeaders });
-    const qrwJson = await qrwResp.json();
+    let qrwJson;
+    try {
+      qrwJson = await qrwResp.json();
+    } catch (qrwParseErr) {
+      throw new Error('接口返回异常，请通过 http://localhost:8520 访问页面');
+    }
     console.log('[qrw_api]', qrwPath, qrwJson);
     if (qrwJson.code === 401) {
       qrwClearAuth();

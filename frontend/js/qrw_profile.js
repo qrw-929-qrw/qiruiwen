@@ -107,6 +107,11 @@ document.addEventListener('DOMContentLoaded', () => {
     qrwToast('已退出登录');
     setTimeout(() => window.location.reload(), 500);
   });
+  document.getElementById('qrw_pf_name_logout').addEventListener('click', () => {
+    qrwClearAuth();
+    qrwToast('已退出登录');
+    setTimeout(() => window.location.reload(), 500);
+  });
   document.querySelectorAll('.qrw_me_pl_tab').forEach((qrwTab) => {
     qrwTab.addEventListener('click', () => {
       document.querySelectorAll('.qrw_me_pl_tab').forEach((qrwItem) => qrwItem.classList.remove('qrw_me_pl_tab_active'));

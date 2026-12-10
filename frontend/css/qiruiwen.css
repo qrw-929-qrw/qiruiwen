@@ -1256,6 +1256,8 @@ img { display: block; }
 .qrw_pf_name { display: flex; align-items: center; gap: 5px; }
 .qrw_pf_name b { font-size: 22px; font-weight: 700; color: #6b4a1a; }
 .qrw_pf_vip { width: 15px; height: 15px; border-radius: 50%; background: #4a9df8; color: #fff; font-size: 9px; font-style: normal; display: flex; align-items: center; justify-content: center; }
+.qrw_pf_name_logout { display: flex; align-items: center; justify-content: center; margin-left: 3px; padding: 0; color: #9a7a45; }
+.qrw_pf_name_logout:active { color: #6b4a1a; }
 .qrw_pf_tags { display: flex; align-items: center; gap: 6px; margin-top: 6px; flex-wrap: wrap; }
 .qrw_pf_tag { display: inline-flex; align-items: center; gap: 2px; padding: 1px 6px; border-radius: 8px; font-size: 9.5px; }
 .qrw_pf_tag_svip { background: linear-gradient(90deg, #ff9ec0, #ff5a8a); color: #fff; }
@@ -1439,3 +1441,50 @@ img { display: block; }
 
 /* 自定义布局按钮：居中胶囊 */
 .qrw_pf_custom { width: fit-content; margin: 16px auto 0; padding: 9px 22px; border-radius: 20px; }
+
+/* ===== 搜索页（首页搜索栏进入） ===== */
+.qrw_search_page { background: #f2f3f5; padding-bottom: 150px; }
+.qrw_sr_head { display: flex; align-items: center; gap: 10px; padding: 8px 12px 10px; }
+.qrw_sr_back { display: flex; align-items: center; color: #1a1a1a; flex: 0 0 auto; }
+.qrw_sr_bar { flex: 1; display: flex; align-items: center; gap: 8px; height: 38px; background: #fff; border-radius: 19px; padding: 0 14px; }
+.qrw_sr_bar_icon { display: flex; color: #9aa0a6; }
+.qrw_sr_input { flex: 1; min-width: 0; border: 0; background: transparent; outline: none; font-size: 15px; color: #1a1a1a; }
+.qrw_sr_input::placeholder { color: #b6bac0; }
+.qrw_sr_entries { display: flex; padding: 4px 2px 14px; }
+.qrw_sr_entry { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 7px; font-size: 12px; color: #1f1f1f; }
+.qrw_sr_entry b { font-weight: 400; }
+.qrw_sr_entry_pic { position: relative; width: 34px; height: 34px; border-radius: 50%; }
+.qrw_sr_entry_pic img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
+.qrw_sr_entry_badge { position: absolute; top: -6px; right: -15px; background: #ff5f7e; color: #fff; font-size: 9px; font-style: normal; line-height: 1; padding: 3px 5px; border-radius: 8px; }
+.qrw_sr_entry_icon { width: 34px; height: 34px; display: flex; align-items: center; justify-content: center; color: #1f1f1f; }
+.qrw_sr_banner { position: relative; display: flex; align-items: center; gap: 8px; margin: 0 12px 12px; padding: 9px 12px; border-radius: 10px; background: linear-gradient(90deg, #ddf8e8, #c3f1d9); }
+.qrw_sr_banner_gift { display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 8px; background: #fff; color: #22b573; flex: 0 0 auto; }
+.qrw_sr_banner_text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.qrw_sr_banner_text b { font-size: 14px; font-weight: 700; color: #1c7d4d; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.qrw_sr_banner_text i { font-size: 9px; font-style: normal; color: #6b9c82; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.qrw_sr_banner_ad { position: absolute; top: 0; right: 17px; font-size: 8px; color: #fff; background: rgba(0, 0, 0, .18); padding: 2px 5px; border-radius: 0 0 0 8px; }
+.qrw_sr_banner_close { position: absolute; right: 3px; top: 2px; color: #fff; display: flex; }
+.qrw_sr_card { margin: 0 12px 12px; padding: 14px 12px; background: #fff; border-radius: 12px; }
+.qrw_sr_card_head { display: flex; align-items: center; justify-content: space-between; }
+.qrw_sr_card_head h3 { font-size: 17px; font-weight: 700; color: #111; }
+.qrw_sr_card_head button { color: #9aa0a6; display: flex; align-items: center; padding: 0; }
+.qrw_sr_chips { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; margin-top: 12px; }
+.qrw_sr_chip { background: #f4f5f7; border-radius: 8px; padding: 7px 12px; font-size: 14px; color: #1f1f1f; }
+.qrw_sr_chip em { font-style: normal; color: #7d838b; }
+.qrw_sr_chip_more { width: 30px; height: 30px; padding: 0; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #8f959d; }
+.qrw_sr_find_grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 12px; row-gap: 14px; margin-top: 13px; }
+.qrw_sr_find_item { text-align: left; font-size: 14px; color: #1f1f1f; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.qrw_sr_find_item i { display: block; margin-top: 3px; font-size: 10px; font-style: normal; color: #b3b7bd; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.qrw_sr_ranks { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 0 12px; align-items: start; }
+.qrw_sr_rank_card { background: #fff; border-radius: 12px; padding: 12px 9px; }
+.qrw_sr_rank_head { display: flex; align-items: center; gap: 6px; padding-left: 2px; }
+.qrw_sr_rank_head h3 { font-size: 16px; font-weight: 700; color: #111; }
+.qrw_sr_rank_play { display: flex; align-items: center; justify-content: center; width: 17px; height: 17px; border-radius: 50%; background: #f0f2f4; color: #1f1f1f; }
+.qrw_sr_rank_list { margin-top: 4px; }
+.qrw_sr_rank_item { display: flex; align-items: flex-start; gap: 6px; width: 100%; padding: 10px 0; text-align: left; }
+.qrw_sr_no { flex: 0 0 18px; width: 18px; font-size: 15px; font-weight: 600; color: #bdc1c6; text-align: center; line-height: 1.2; }
+.qrw_sr_no_top { color: #ff5a5f; font-style: italic; }
+.qrw_sr_dot { display: block; width: 6px; height: 6px; margin: 6px auto 0; border-radius: 50%; background: #ff5a5f; }
+.qrw_sr_rank_text { flex: 1; min-width: 0; }
+.qrw_sr_rank_text b { display: block; font-size: 14px; font-weight: 500; color: #111; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.qrw_sr_rank_text em { display: block; margin-top: 3px; font-size: 10px; font-style: normal; color: #b3b7bd; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

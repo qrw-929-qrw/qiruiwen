@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- 姓名：【戚瑞雯】 | 学号：【24002120520】 | 时间：2026-12-06 | 大模型：Trae 专有模型 -->
+<!-- 姓名：【戚瑞雯】 | 学号：【24002120520】 | 时间：2026-12-10 | 大模型：DeepSeek-V4.1-Flash -->
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
@@ -11,241 +11,126 @@
 <body>
   <div class="qrw_page qrw_search_page">
     <!-- 顶部搜索栏 -->
-    <header class="qrw_sp_searchbar">
-      <a class="qrw_sp_logo" href="index.html" aria-label="QQ音乐"><span data-qrw-icon="music" data-qrw-size="18"></span></a>
-      <a class="qrw_sp_searchbox" href="search.html">
-        <span class="qrw_sp_sb_main">林俊杰</span>
-        <span class="qrw_sp_sb_hint">搜江南林俊杰的还会搜</span>
-        <span class="qrw_sp_sb_icon" data-qrw-icon="music" data-qrw-size="18"></span>
-      </a>
-      <a class="qrw_sp_welfare" href="profile.html" aria-label="福利">¥<em>福利</em></a>
+    <header class="qrw_sr_head">
+      <a class="qrw_sr_back" href="index.html" aria-label="返回" data-qrw-icon="back" data-qrw-size="22"></a>
+      <form class="qrw_sr_bar" id="qrw_sr_form">
+        <span class="qrw_sr_bar_icon" data-qrw-icon="search" data-qrw-size="18"></span>
+        <input class="qrw_sr_input" id="qrw_sr_input" type="search" placeholder="林俊杰歌词卡" autocomplete="off">
+      </form>
     </header>
 
-    <!-- AI 问候 -->
-    <a class="qrw_h_hi" href="ai.html">
-      <h1>Hi，我是元宝</h1>
-      <span class="qrw_h_hi_arrow" data-qrw-icon="right" data-qrw-size="22"></span>
-    </a>
-
-    <!-- 场景探索 横滑 -->
-    <div class="qrw_h_scenes">
-      <a class="qrw_h_scene qrw_scene_a" href="list.html">
-        <span class="qrw_h_scene_tag">场景探索</span>
-        <strong>给你挑了几首KTV必点的，拿起麦克风试试</strong>
-        <span class="qrw_h_scene_meta"><img src="images/qrw_cover_01.svg" alt=""><em>欢唱时刻</em></span>
+    <!-- 快捷入口 -->
+    <div class="qrw_sr_entries">
+      <a class="qrw_sr_entry" href="list.html">
+        <span class="qrw_sr_entry_pic">
+          <img src="images/qrw_cover_02.svg" alt="歌手">
+          <em class="qrw_sr_entry_badge">新歌</em>
+        </span>
+        <b>歌手</b>
       </a>
-      <a class="qrw_h_scene qrw_scene_b" href="list.html">
-        <span class="qrw_h_scene_tag">场景探索</span>
-        <strong>开车时听这几首，心情会轻快不少</strong>
-        <span class="qrw_h_scene_meta"><img src="images/qrw_cover_02.svg" alt=""><em>开车通勤</em></span>
+      <a class="qrw_sr_entry" href="list.html">
+        <span class="qrw_sr_entry_icon" data-qrw-icon="chart" data-qrw-size="22"></span>
+        <b>热歌榜</b>
       </a>
-      <a class="qrw_h_scene qrw_scene_c" href="list.html">
-        <span class="qrw_h_scene_tag">场景探索</span>
-        <strong>健身暴汗燃脂，听这些更带劲</strong>
-        <span class="qrw_h_scene_meta"><img src="images/qrw_cover_03.svg" alt=""><em>健身燃脂</em></span>
+      <a class="qrw_sr_entry" href="list.html">
+        <span class="qrw_sr_entry_icon" data-qrw-icon="bag" data-qrw-size="22"></span>
+        <b>扑淘商城</b>
+      </a>
+      <a class="qrw_sr_entry" href="list.html">
+        <span class="qrw_sr_entry_icon" data-qrw-icon="crown" data-qrw-size="22"></span>
+        <b>听书会员</b>
       </a>
     </div>
 
-    <!-- 为你推荐 -->
-    <section class="qrw_h_block">
-      <div class="qrw_h_block_head"><h2>为你推荐</h2></div>
-      <div class="qrw_sp_grid">
-        <a class="qrw_sp_card" href="list.html">
-          <div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#ff5b6b,#8b1a3a);">
-            <span class="qrw_sp_card_label qrw_sp_card_label--top"><b>无畏契约</b><i>Valorant</i></span>
-          </div>
-          <div class="qrw_sp_card_title qrw_sp_card_title--2">精准射击，燃爆全场</div>
-          <div class="qrw_sp_card_sub">已收录「林俊杰」 2天前搜</div>
-        </a>
-        <a class="qrw_sp_card" href="list.html">
-          <div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#d4a574,#8a5a2b);">
-            <span class="qrw_sp_card_label qrw_sp_card_label--top"><b>R&amp;B</b><i>Rhythm&amp;Blues</i></span>
-          </div>
-          <div class="qrw_sp_card_title qrw_sp_card_title--2">节奏与灵魂，感受律动</div>
-          <div class="qrw_sp_card_sub">由歌手「袁娅维TIA RAY」推荐</div>
-        </a>
-        <a class="qrw_sp_card" href="list.html">
-          <div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#ffb347,#ff7e3f);">
-            <span class="qrw_sp_card_label qrw_sp_card_label--top"><b>健身</b><i>Fitness</i></span>
-          </div>
-          <div class="qrw_sp_card_title qrw_sp_card_title--2">搏击暴击，燃动此刻</div>
-          <div class="qrw_sp_card_sub">此时此刻，动起来</div>
-        </a>
+    <!-- 广告横幅 -->
+    <div class="qrw_sr_banner">
+      <span class="qrw_sr_banner_gift" data-qrw-icon="sparkle" data-qrw-size="18"></span>
+      <div class="qrw_sr_banner_text">
+        <b>来元宝免费领豪华绿钻</b>
+        <i>最高领月卡，畅听VIP歌曲</i>
+      </div>
+      <span class="qrw_sr_banner_ad">广告</span>
+      <button class="qrw_sr_banner_close" aria-label="关闭" data-qrw-icon="close" data-qrw-size="12"></button>
+    </div>
+
+    <!-- 搜索历史 -->
+    <section class="qrw_sr_card qrw_sr_history">
+      <div class="qrw_sr_card_head">
+        <h3>搜索历史</h3>
+        <button class="qrw_sr_history_clear" id="qrw_sr_history_clear" aria-label="清空搜索历史" data-qrw-icon="trash" data-qrw-size="18"></button>
+      </div>
+      <div class="qrw_sr_chips" id="qrw_sr_chips">
+        <button class="qrw_sr_chip" type="button"><em>江南</em> 林俊杰</button>
+        <button class="qrw_sr_chip" type="button">江南雪</button>
+        <button class="qrw_sr_chip" type="button">我还想她</button>
+        <button class="qrw_sr_chip qrw_sr_chip_more" type="button" aria-label="展开更多" data-qrw-icon="down" data-qrw-size="16"></button>
       </div>
     </section>
 
-    <!-- 曲风 -->
-    <section class="qrw_h_block">
-      <div class="qrw_h_block_head"><h2>曲风</h2></div>
-      <div class="qrw_sp_grid">
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#3a3a3a,#111);"><span class="qrw_sp_card_label"><b>说唱</b><i>HipHop</i></span></div><div class="qrw_sp_card_title">说唱，给你力量</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#e8d5a8,#b89b6a);"><span class="qrw_sp_card_label"><b>国乐</b><i>Guo Yue</i></span></div><div class="qrw_sp_card_title">千年音韵焕新，聆听山河</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#4a1a6b,#1a0a2b);"><span class="qrw_sp_card_label"><b>电音</b><i>Electronic</i></span></div><div class="qrw_sp_card_title">感受电音脉动</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#2c4a6b,#1a2a3b);"><span class="qrw_sp_card_label"><b>民谣</b><i>Folk</i></span></div><div class="qrw_sp_card_title">慢诉生活，民谣伴你同行</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#6b2c4a,#2b0a1a);"><span class="qrw_sp_card_label"><b>戏曲</b><i>Chinese Opera</i></span></div><div class="qrw_sp_card_title">听戏曲之美，感华夏之韵</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#b8864a,#7a5a2b);"><span class="qrw_sp_card_label"><b>R&amp;B</b><i>Rhythm&amp;Blues</i></span></div><div class="qrw_sp_card_title">节奏与灵魂的碰撞</div></a>
+    <!-- 搜索发现 -->
+    <section class="qrw_sr_card qrw_sr_find">
+      <div class="qrw_sr_card_head">
+        <h3>搜索发现</h3>
+        <button class="qrw_sr_refresh" id="qrw_sr_refresh" aria-label="换一批" data-qrw-icon="refresh" data-qrw-size="16"></button>
+      </div>
+      <div class="qrw_sr_find_grid">
+        <button class="qrw_sr_find_item" type="button" data-qrw-word="江南雪礼越">江南雪礼越</button>
+        <button class="qrw_sr_find_item" type="button" data-qrw-word="林俊杰"><span>林俊杰</span><i>搜江南林俊杰的还会搜</i></button>
+        <button class="qrw_sr_find_item" type="button" data-qrw-word="白话 红楼梦">白话 红楼梦</button>
+        <button class="qrw_sr_find_item" type="button" data-qrw-word="我们太倔强连天都不忍">我们太倔强连天都不忍</button>
+        <button class="qrw_sr_find_item" type="button" data-qrw-word="医道官途">医道官途</button>
+        <button class="qrw_sr_find_item" type="button" data-qrw-word="一眼万年我还想他">一眼万年我还想他</button>
+        <button class="qrw_sr_find_item" type="button" data-qrw-word="王菲"><span>王菲</span><i>近期循环</i></button>
+        <button class="qrw_sr_find_item" type="button" data-qrw-word="徐佳莹"><span>徐佳莹</span><i>我的聆听记录</i></button>
       </div>
     </section>
 
-    <!-- 地区 -->
-    <section class="qrw_h_block">
-      <div class="qrw_h_block_head"><h2>地区</h2></div>
-      <div class="qrw_sp_grid">
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#a8d8b8,#5b9bd5);"><span class="qrw_sp_card_label"><b>欧美</b><i>Western</i></span></div><div class="qrw_sp_card_title">走在欧美潮流最前线</div><div class="qrw_sp_card_sub">浏览过万</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#b8c5f0,#6a7fd5);"><span class="qrw_sp_card_label"><b>韩流</b><i>K-POP</i></span></div><div class="qrw_sp_card_title">新热K-POP福利都在这！</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#b8e0c8,#5bbf8a);"><span class="qrw_sp_card_label"><b>泰语</b><i>Thai</i></span></div><div class="qrw_sp_card_title">Billkin PP 陪伴你</div></a>
-      </div>
-    </section>
+    <!-- 热门搜索 / 我的热搜 -->
+    <div class="qrw_sr_ranks">
+      <section class="qrw_sr_rank_card">
+        <div class="qrw_sr_rank_head">
+          <h3>热门搜索</h3>
+          <span class="qrw_sr_rank_play" data-qrw-icon="play" data-qrw-size="12"></span>
+        </div>
+        <div class="qrw_sr_rank_list" id="qrw_sr_hot_list"></div>
+      </section>
+      <section class="qrw_sr_rank_card">
+        <div class="qrw_sr_rank_head">
+          <h3>我的热搜</h3>
+          <span class="qrw_sr_rank_play" data-qrw-icon="play" data-qrw-size="12"></span>
+        </div>
+        <div class="qrw_sr_rank_list" id="qrw_sr_mine_list"></div>
+      </section>
+    </div>
 
-    <!-- 发现新鲜 -->
-    <section class="qrw_h_block">
-      <div class="qrw_h_block_head"><h2>发现新鲜</h2></div>
-      <div class="qrw_sp_grid">
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#4a9fd5,#2b6b8a);"><span class="qrw_sp_card_label"><b>世界杯</b><i>WORLD CUP</i></span></div><div class="qrw_sp_card_title">听见世界杯，激情无国界</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#4a4a4a,#1a1a1a);"><span class="qrw_sp_card_label"><b>巅峰榜</b><i>DIANFENG</i></span></div><div class="qrw_sp_card_title">《异想天开》周榜夺冠</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#3a3a4a,#1a1a2b);"><span class="qrw_sp_card_label"><b>综艺</b><i>VARIETY</i></span></div><div class="qrw_sp_card_title">天赐的声音</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#1a2a4a,#050a1a);"><span class="qrw_sp_card_label"><b>银河计划</b><i>GALAXY</i></span></div><div class="qrw_sp_card_title">加入银河，点亮星光！</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#e8c874,#b8862b);"><span class="qrw_sp_card_label"><b>公告牌</b><i>BILLBOARD</i></span></div><div class="qrw_sp_card_title">全球音乐行业观察者！</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#2a2a3a,#0a0a1a);"><span class="qrw_sp_card_label"><b>AI音乐</b><i>AI MUSIC</i></span></div><div class="qrw_sp_card_title">创作零距离</div></a>
+    <!-- 迷你播放器 -->
+    <div class="qrw_mini_player qrw_mini_v2 qrw_sp_mini" style="display:none;">
+      <div class="qrw_mini_left">
+        <span class="qrw_h_mini_coverwrap">
+          <img class="qrw_mini_cover" src="images/qrw_cover_05.svg" alt="封面">
+          <em class="qrw_h_mini_tag qrw_sp_tag">明日坐标</em>
+        </span>
+        <div class="qrw_mini_info">
+          <div class="qrw_mini_name">明日坐标</div>
+          <div class="qrw_mini_artist"> -</div>
+        </div>
       </div>
-    </section>
+      <button class="qrw_mini_heart" data-qrw-icon="heart" data-qrw-size="22"></button>
+      <div class="qrw_mini_actions">
+        <button class="qrw_mini_play" data-qrw-icon="play" data-qrw-size="25"></button>
+        <button class="qrw_mini_list" data-qrw-icon="list" data-qrw-size="23"></button>
+      </div>
+    </div>
 
-    <!-- 场景乐单 -->
-    <section class="qrw_h_block">
-      <div class="qrw_h_block_head"><h2>场景乐单</h2></div>
-      <div class="qrw_sp_grid">
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#2a6b3a,#0a3a1a);"><span class="qrw_sp_card_label"><b>铃声专区</b><i>RINGZONE</i></span></div><div class="qrw_sp_card_title">潮流铃声，随心切换！</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#c89b6a,#8a5a2b);"><span class="qrw_sp_card_label"><b>旅行</b><i>TRAVEL</i></span></div><div class="qrw_sp_card_title">音乐带你去远行～</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#c8d0d8,#8a96a0);"><span class="qrw_sp_card_label"><b>身心</b><i>RELAX</i></span></div><div class="qrw_sp_card_title">身心平和，回归宁静</div></a>
-      </div>
-    </section>
-
-    <!-- 深度品味 -->
-    <section class="qrw_h_block">
-      <div class="qrw_h_block_head"><h2>深度品味</h2></div>
-      <div class="qrw_sp_grid">
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#7a5ad5,#3a1a6b);"><span class="qrw_sp_card_label"><b>音乐有话说</b><i>SONGWRITING</i></span></div><div class="qrw_sp_card_title">百位词曲名家集</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#5a8ad5,#2a4a8a);"><span class="qrw_sp_card_label"><b>音乐灵感</b><i>INSPIRATION</i></span></div><div class="qrw_sp_card_title">不止听歌，更听音乐背后</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#e84a4a,#8a1a1a);"><span class="qrw_sp_card_label"><b>正音</b><i>ORIGINAL</i></span></div><div class="qrw_sp_card_title">让主旋律唱响</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#9ad574,#5a9a3a);"><span class="qrw_sp_card_label"><b>腾飞联盟</b><i>K95S</i></span></div><div class="qrw_sp_card_title">官方助推宝藏新人集合</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#d4a554,#8a5a1a);"><span class="qrw_sp_card_label"><b>金钥匙计划</b><i>GOLDENKEY</i></span></div><div class="qrw_sp_card_title">你爱听的歌，原来都出自这里</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#4a6ad5,#1a2a6b);"><span class="qrw_sp_card_label"><b>拿索斯</b><i>NAXOS</i></span></div><div class="qrw_sp_card_title">拿索斯古典精选</div></a>
-      </div>
-    </section>
-
-    <!-- 影视 -->
-    <section class="qrw_h_block">
-      <div class="qrw_h_block_head"><h2>影视</h2></div>
-      <div class="qrw_sp_grid">
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#8a6a4a,#3a2a1a);"><span class="qrw_sp_card_label"><b>国产影视</b><i>SOUNDTRACK</i></span></div><div class="qrw_sp_card_title">限时闯关，“京”险不断</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#8abb7a,#3a6b2a);"><span class="qrw_sp_card_label"><b>欧美影视</b><i>SOUNDTRACK</i></span></div><div class="qrw_sp_card_title">搏命一战，撕碎规则</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#e88ab5,#8a3a6b);"><span class="qrw_sp_card_label"><b>日本影视</b><i>JAPAN</i></span></div><div class="qrw_sp_card_title">萌妹杀手，热血青春</div></a>
-      </div>
-    </section>
-
-    <!-- 游戏 -->
-    <section class="qrw_h_block">
-      <div class="qrw_h_block_head"><h2>游戏</h2></div>
-      <div class="qrw_sp_grid">
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#c5b8f0,#7a6ad5);"><span class="qrw_sp_card_label"><b>游戏</b><i>Game</i></span></div><div class="qrw_sp_card_title">让音乐吹响胜利的号角</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#7ab8f0,#3a6bd5);"><span class="qrw_sp_card_label"><b>原神</b><i>Genshin Impact</i></span></div><div class="qrw_sp_card_title">来自提瓦特大陆的音乐</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#f0b07a,#d57a3a);"><span class="qrw_sp_card_label"><b>侠盗</b><i>GTA</i></span></div><div class="qrw_sp_card_title">在光与影的都市驰骋</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#b8f0d0,#6ad59a);"><span class="qrw_sp_card_label"><b>无限暖暖</b><i>Infinity Nikki</i></span></div><div class="qrw_sp_card_title">收集美好的开放世界</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#a08060,#4a3a2a);"><span class="qrw_sp_card_label"><b>刺客信条</b><i>Assassin's Creed</i></span></div><div class="qrw_sp_card_title">万物皆虚 万事皆允</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#8a9ab0,#4a5a70);"><span class="qrw_sp_card_label"><b>三角战略</b><i>TRIANGLE</i></span></div><div class="qrw_sp_card_title">冰封过后的战歌</div></a>
-      </div>
-    </section>
-
-    <!-- 二次元 -->
-    <section class="qrw_h_block">
-      <div class="qrw_h_block_head"><h2>二次元</h2></div>
-      <div class="qrw_sp_grid">
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#ffb8d5,#e87ab0);"><span class="qrw_sp_card_label"><b>二次元</b><i>Nijigen</i></span></div><div class="qrw_sp_card_title">二次元新热全收集！</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#7ab8f0,#2a5a8a);"><span class="qrw_sp_card_label"><b>奥特曼</b><i>ULTRAMAN</i></span></div><div class="qrw_sp_card_title">奥特曼官方音乐合集上线</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#9ad5c5,#3a9a8a);"><span class="qrw_sp_card_label"><b>吉卜力</b><i>GHIBLI</i></span></div><div class="qrw_sp_card_title">走进吉卜力的世界</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#8a2a3a,#2b0a10);"><span class="qrw_sp_card_label"><b>灵笼</b><i>Ling Cage</i></span></div><div class="qrw_sp_card_title">聆听末日交响，感受灵魂</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#4a6ab0,#1a2a5a);"><span class="qrw_sp_card_label"><b>死神</b><i>Bleach</i></span></div><div class="qrw_sp_card_title">听！斩魄刀的低语</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#e85a5a,#8a1a1a);"><span class="qrw_sp_card_label"><b>名侦探</b><i>CONAN</i></span></div><div class="qrw_sp_card_title">真相只有一个</div></a>
-      </div>
-    </section>
-
-    <!-- 儿童 -->
-    <section class="qrw_h_block">
-      <div class="qrw_h_block_head"><h2>儿童</h2></div>
-      <div class="qrw_sp_grid">
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#ffc07a,#ff8a3a);"><span class="qrw_sp_card_label"><b>礼包专享</b><i>Learn And Grow</i></span></div><div class="qrw_sp_card_title">Learn&amp;Grow!</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#c89bff,#8a5ad5);"><span class="qrw_sp_card_label"><b>儿歌</b><i>Children's Song</i></span></div><div class="qrw_sp_card_title">每天一首不重样</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#ff8a8a,#d53a3a);"><span class="qrw_sp_card_label"><b>耳朵</b><i>EARS</i></span></div><div class="qrw_sp_card_title">耳朵里的小世界</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#b89bff,#7a5ad5);"><span class="qrw_sp_card_label"><b>勋章活动</b><i>Activities</i></span></div><div class="qrw_sp_card_title">Something For Kids</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#a59bff,#6a5ad5);"><span class="qrw_sp_card_label"><b>故事</b><i>Story</i></span></div><div class="qrw_sp_card_title">永远相信童话和魔法</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#9bd5ff,#5ab0e0);"><span class="qrw_sp_card_label"><b>听阿贝</b><i>ABEI</i></span></div><div class="qrw_sp_card_title">听阿贝讲故事</div></a>
-      </div>
-    </section>
-
-    <!-- 音质 -->
-    <section class="qrw_h_block">
-      <div class="qrw_h_block_head"><h2>音质</h2></div>
-      <div class="qrw_sp_grid">
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#ffb066,#e8733a);"><span class="qrw_sp_card_label"><b>智能混音</b><i></i></span></div><div class="qrw_sp_card_title">体验无缝切换音乐</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#7ad5b0,#3aa07a);"><span class="qrw_sp_card_label"><b>360 Reality Audio</b><i></i></span></div><div class="qrw_sp_card_title">360°环绕，声临其境</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#ff9ad5,#e85ab0);"><span class="qrw_sp_card_label"><b>黑胶</b><i></i></span></div><div class="qrw_sp_card_title">还原真实音色</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#7ad5e0,#3a9aaa);"><span class="qrw_sp_card_label"><b>臻品全景声</b><i></i></span></div><div class="qrw_sp_card_title">一秒沦陷，沉浸体验</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#e89bff,#b05ad5);"><span class="qrw_sp_card_label"><b>臻品母带</b><i></i></span></div><div class="qrw_sp_card_title">深度还原母带品质</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#7aa5ff,#3a5ad5);"><span class="qrw_sp_card_label"><b>杜比</b><i></i></span></div><div class="qrw_sp_card_title">全方位沉浸</div></a>
-      </div>
-    </section>
-
-    <!-- 疗愈 -->
-    <section class="qrw_h_block">
-      <div class="qrw_h_block_head"><h2>疗愈</h2></div>
-      <div class="qrw_sp_grid">
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#9be8b0,#3aa85a);"><span class="qrw_sp_card_label"><b>疗愈</b><i>HEALING</i></span></div><div class="qrw_sp_card_title">打造多维的疗愈音乐世界</div><div class="qrw_sp_card_sub">播放过万</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#6a9aff,#2a4ad5);"><span class="qrw_sp_card_label"><b>助眠</b><i>SLEEP</i></span></div><div class="qrw_sp_card_title">轻音乐助你快速入眠</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#ffc07a,#e88a3a);"><span class="qrw_sp_card_label"><b>专注</b><i>FOCUS</i></span></div><div class="qrw_sp_card_title">轻音乐提升专注力</div></a>
-      </div>
-    </section>
-
-    <!-- 有声书 -->
-    <section class="qrw_h_block">
-      <div class="qrw_h_block_head"><h2>有声书</h2></div>
-      <div class="qrw_sp_grid">
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#3a3a4a,#0a0a1a);"><span class="qrw_sp_card_label"><b>动漫原著</b><i></i></span></div><div class="qrw_sp_card_title">动漫党速戳！抢听名场面</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#e8d5a0,#b89860);"><span class="qrw_sp_card_label"><b>畅销书</b><i></i></span></div><div class="qrw_sp_card_title">尽享高品质热门畅销书</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#9a7ad5,#5a3a8a);"><span class="qrw_sp_card_label"><b>广播剧</b><i></i></span></div><div class="qrw_sp_card_title">你喜欢的小说都在这</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#7ab8f0,#3a6ab0);"><span class="qrw_sp_card_label"><b>女频甜宠</b><i></i></span></div><div class="qrw_sp_card_title">女生心动精选，浪漫声控</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#8ac5f0,#3a7ab0);"><span class="qrw_sp_card_label"><b>影视原著</b><i></i></span></div><div class="qrw_sp_card_title">追剧不用停，剧情抢先听</div></a>
-        <a class="qrw_sp_card" href="list.html"><div class="qrw_sp_card_cover" style="background:linear-gradient(135deg,#3a5a3a,#0a1a0a);"><span class="qrw_sp_card_label"><b>剑来</b><i></i></span></div><div class="qrw_sp_card_title">和陈平安一起闯荡</div></a>
-      </div>
-    </section>
+    <!-- 底部导航 -->
+    <nav class="qrw_tabbar qrw_sp_tabbar">
+      <a href="index.html"><span data-qrw-icon="home"></span>首页</a>
+      <a href="video.html"><span data-qrw-icon="video"></span>视频</a>
+      <a href="search.html" class="qrw_tab_active"><span data-qrw-icon="search"></span>搜索</a>
+      <a href="ai.html"><span data-qrw-icon="star"></span>星光</a>
+      <a href="profile.html"><span data-qrw-icon="user"></span>我的</a>
+    </nav>
   </div>
-
-  <!-- 迷你播放器 -->
-  <div class="qrw_mini_player qrw_mini_v2 qrw_sp_mini" style="display:none;">
-    <div class="qrw_mini_left">
-      <span class="qrw_h_mini_coverwrap">
-        <img class="qrw_mini_cover" src="images/qrw_cover_05.svg" alt="封面">
-        <em class="qrw_h_mini_tag qrw_sp_tag">明日坐标</em>
-      </span>
-      <div class="qrw_mini_info">
-        <div class="qrw_mini_name">明日坐标</div>
-        <div class="qrw_mini_artist"> -</div>
-      </div>
-    </div>
-    <button class="qrw_mini_heart" data-qrw-icon="heart" data-qrw-size="22"></button>
-    <div class="qrw_mini_actions">
-      <button class="qrw_mini_play" data-qrw-icon="play" data-qrw-size="25"></button>
-      <button class="qrw_mini_list" data-qrw-icon="list" data-qrw-size="23"></button>
-    </div>
-  </div>
-
-  <!-- 底部导航 -->
-  <nav class="qrw_tabbar qrw_sp_tabbar">
-    <a href="index.html"><span data-qrw-icon="home"></span>首页</a>
-    <a href="video.html"><span data-qrw-icon="video"></span>视频</a>
-    <a href="search.html" class="qrw_tab_active"><span data-qrw-icon="search"></span>搜索</a>
-    <a href="ai.html"><span data-qrw-icon="star"></span>星光</a>
-    <a href="profile.html"><span data-qrw-icon="user"></span>我的</a>
-  </nav>
 
   <script src="js/qrw_common.js"></script>
   <script src="js/qrw_search.js"></script>

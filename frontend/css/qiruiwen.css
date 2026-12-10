@@ -1591,3 +1591,45 @@ img { display: block; }
 .qrw_ts_card_labels em { font-size: 9px; font-style: normal; color: rgba(255,255,255,.92); text-align: right; }
 .qrw_ts_card b { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-top: 8px; font-size: 13px; font-weight: 400; line-height: 1.4; color: #222; }
 .qrw_ts_sub { display: block; margin-top: 2px; font-size: 11px; color: #a0a4aa; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* ===== 元宝 AI 对话页 ===== */
+.qrw_ac_page { background: #f6f7f9; padding-bottom: 90px; }
+.qrw_ac_head { position: sticky; top: 0; z-index: 6; display: flex; align-items: center; gap: 8px; padding: 10px 12px 8px; background: #f6f7f9; }
+.qrw_ac_back { display: flex; align-items: center; justify-content: center; width: 34px; height: 34px; color: #1a1a1a; }
+.qrw_ac_title { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center; gap: 6px; }
+.qrw_ac_avatar { width: 26px; height: 26px; border-radius: 50%; background: linear-gradient(135deg,#31d17c,#0fa968); color: #fff; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.qrw_ac_title b { font-size: 17px; font-weight: 600; color: #111; }
+.qrw_ac_new { width: 34px; height: 34px; display: flex; align-items: center; justify-content: center; color: #444; }
+.qrw_ac_intro { padding: 6px 16px 0; }
+.qrw_ac_intro h1 { font-size: 25px; font-weight: 800; color: #111; letter-spacing: .3px; }
+.qrw_ac_intro p { margin-top: 7px; font-size: 13px; color: #8f959d; }
+.qrw_ac_cards { padding: 14px 12px 4px; column-count: 2; column-gap: 10px; column-fill: balance; }
+.qrw_ac_card { display: block; width: 100%; margin-bottom: 10px; break-inside: avoid; padding: 12px; background: #fff; border-radius: 14px; text-align: left; box-shadow: 0 1px 8px rgba(17,24,39,.05); }
+.qrw_ac_tag { font-size: 10px; color: #9aa0a6; }
+.qrw_ac_card b { display: block; margin-top: 6px; font-size: 15px; font-weight: 600; line-height: 1.35; color: #111; }
+.qrw_ac_card p { margin-top: 4px; font-size: 12px; color: #8f959d; line-height: 1.4; }
+.qrw_ac_thumb { display: flex; align-items: center; justify-content: center; height: 62px; margin-top: 10px; border-radius: 9px; font-size: 25px; }
+.qrw_ac_g1 { background: linear-gradient(135deg,#dfeee8,#b9dccd); }
+.qrw_ac_g2 { background: linear-gradient(135deg,#e3eef7,#bcd6ea); }
+.qrw_ac_g3 { background: linear-gradient(135deg,#e8e3f4,#cfc5e8); }
+.qrw_ac_g4 { background: linear-gradient(135deg,#f5e7d9,#e8cfb4); }
+.qrw_ac_g5 { background: linear-gradient(135deg,#f7e0e0,#eec2c2); }
+.qrw_ac_g6 { background: linear-gradient(135deg,#e5f0da,#c9e0b4); }
+.qrw_ac_chat { display: flex; flex-direction: column; gap: 16px; padding: 12px 12px 20px; min-height: calc(100vh - 160px); }
+.qrw_ac_msg { display: flex; align-items: flex-start; }
+.qrw_ac_msg_user { justify-content: flex-end; }
+.qrw_ac_bot_avatar { flex: 0 0 auto; width: 28px; height: 28px; margin-right: 8px; border-radius: 50%; background: linear-gradient(135deg,#31d17c,#0fa968); color: #fff; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.qrw_ac_bubble { max-width: 76%; padding: 10px 12px; border-radius: 14px; font-size: 14px; line-height: 1.6; word-break: break-word; }
+.qrw_ac_msg_user .qrw_ac_bubble { background: #31c27c; color: #fff; border-top-right-radius: 5px; }
+.qrw_ac_bubble_bot { background: #fff; color: #222; border-top-left-radius: 5px; box-shadow: 0 1px 6px rgba(17,24,39,.05); }
+.qrw_ac_songs { display: flex; flex-direction: column; gap: 6px; margin-top: 9px; }
+.qrw_ac_song { display: flex; align-items: center; gap: 8px; padding: 7px; background: #f6f7f9; border-radius: 8px; }
+.qrw_ac_song img { width: 38px; height: 38px; border-radius: 6px; object-fit: cover; }
+.qrw_ac_song b { display: block; font-size: 13px; font-weight: 500; color: #111; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 150px; }
+.qrw_ac_song em { display: block; margin-top: 2px; font-size: 11px; font-style: normal; color: #8f959d; }
+.qrw_ac_song i { margin-left: auto; display: flex; color: #31c27c; }
+.qrw_ac_bar { position: fixed; left: 50%; bottom: 0; transform: translateX(-50%); z-index: 8; width: 100%; max-width: 430px; display: flex; align-items: center; gap: 8px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: #f6f7f9; }
+.qrw_ac_icon { flex: 0 0 auto; width: 34px; height: 40px; display: flex; align-items: center; justify-content: center; color: #333; }
+.qrw_ac_input { flex: 1; min-width: 0; height: 42px; padding: 0 14px; border-radius: 21px; background: #eceef1; font-size: 14px; color: #111; }
+.qrw_ac_input::placeholder { color: #9aa0a6; }
+.qrw_ac_send { flex: 0 0 auto; height: 36px; padding: 0 15px; border-radius: 18px; background: #31c27c; color: #fff; font-size: 14px; }

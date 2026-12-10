@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<!-- 姓名：【戚瑞雯】 | 学号：【24002120520】 | 时间：2026-12-10 | 大模型：DeepSeek-V4.1-Flash -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>搜索 - QQ音乐</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/qiruiwen.css">
+</head>
+<body>
+  <div class="qrw_page qrw_ts_page">
+    <!-- 顶部搜索栏 -->
+    <header class="qrw_ts_head">
+      <a class="qrw_ts_bar" href="search.html">
+        <span class="qrw_ts_mascot">元</span>
+        <span class="qrw_ts_placeholder">林俊杰&nbsp; 搜江南林俊杰的还会搜</span>
+        <span class="qrw_ts_mic" data-qrw-icon="mic" data-qrw-size="19"></span>
+      </a>
+      <a class="qrw_ts_welfare" href="profile.html">
+        <span class="qrw_ts_welfare_badge">福利</span>¥
+      </a>
+    </header>
+
+    <!-- 元宝 -->
+    <section class="qrw_ts_yuanbao">
+      <a class="qrw_ts_yuanbao_head" href="ai.html">
+        <h2>Hi，我是元宝</h2>
+        <span data-qrw-icon="right" data-qrw-size="20"></span>
+      </a>
+      <div class="qrw_ts_scene">
+        <a class="qrw_ts_scene_card qrw_ts_scene_pink" href="list.html">
+          <i>场景探索</i>
+          <b>给你挑了几首KTV必点的，拿起麦克风试试</b>
+          <span><em class="qrw_ts_scene_pic"></em>欢唱时刻</span>
+        </a>
+        <a class="qrw_ts_scene_card qrw_ts_scene_blue" href="list.html">
+          <i>场景探索</i>
+          <b>开车时听这几首，心情会轻快不少</b>
+          <span><em class="qrw_ts_scene_pic"></em>开车通勤</span>
+        </a>
+        <a class="qrw_ts_scene_card qrw_ts_scene_purple" href="list.html">
+          <i>场景探索</i>
+          <b>健身撸铁时，试试这份能量歌单</b>
+          <span><em class="qrw_ts_scene_pic"></em>运动健身</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 分类栏目由脚本渲染 -->
+    <div id="qrw_ts_sections"></div>
+
+    <!-- 迷你播放器 -->
+    <div class="qrw_mini_player qrw_mini_v2 qrw_ts_mini" style="display:none;">
+      <div class="qrw_mini_left">
+        <span class="qrw_h_mini_coverwrap">
+          <img class="qrw_mini_cover" src="images/qrw_cover_05.svg" alt="封面">
+          <em class="qrw_h_mini_tag qrw_ts_tag">明日坐标</em>
+        </span>
+        <div class="qrw_mini_info">
+          <div class="qrw_mini_name">明日坐标</div>
+          <div class="qrw_mini_artist">林俊杰/王者荣耀</div>
+        </div>
+      </div>
+      <button class="qrw_mini_heart" data-qrw-icon="heart" data-qrw-size="22"></button>
+      <div class="qrw_mini_actions">
+        <button class="qrw_mini_play" data-qrw-icon="play" data-qrw-size="25"></button>
+        <button class="qrw_mini_list" data-qrw-icon="list" data-qrw-size="23"></button>
+      </div>
+    </div>
+
+    <!-- 底部导航 -->
+    <nav class="qrw_tabbar qrw_ts_tabbar">
+      <a href="index.html"><span data-qrw-icon="home"></span>首页</a>
+      <a href="video.html"><span data-qrw-icon="video"></span>视频</a>
+      <a href="search_tab.html" class="qrw_tab_active"><span data-qrw-icon="search"></span>搜索</a>
+      <a href="ai.html"><span data-qrw-icon="star"></span>星光</a>
+      <a href="profile.html"><span data-qrw-icon="user"></span>我的</a>
+    </nav>
+  </div>
+
+  <script src="js/qrw_common.js"></script>
+  <script src="js/qrw_search_tab.js"></script>
+</body>
+</html>

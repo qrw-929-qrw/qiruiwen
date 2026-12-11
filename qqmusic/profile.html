@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<!--
+  作者：戚瑞雯
+  创建时间：2026-12-11
+  使用大模型：DeepSeek-V4.1-Flash
+  功能名称：我的 - QQ音乐
+-->
+<!-- 姓名：【戚瑞雯】 | 学号：【24002120520】 | 时间：2026-12-06 | 大模型：Trae 专有模型 -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>我的 - QQ音乐</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/qiruiwen.css">
+</head>
+<body>
+  <div class="qrw_page qrw_pf_page">
+    <!-- 顶部栏 -->
+    <header class="qrw_pf_top">
+      <a class="qrw_pf_logo" href="index.html" aria-label="QQ音乐"><span data-qrw-icon="music" data-qrw-size="18"></span></a>
+      <a class="qrw_pf_pill" href="search.html">
+        <span class="qrw_pfg_pill_mag" data-qrw-icon="search" data-qrw-size="15"></span>
+        <b class="qrw_pfg_pill_logged">10000小时</b>
+        <b class="qrw_pfg_pill_guest">江南怎么把水乡揉进R...</b>
+      </a>
+      <div class="qrw_pf_icons">
+        <span class="qrw_pf_iconbtn">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5.5" width="16" height="15" rx="2.5"/><path d="M8 3.5v4M16 3.5v4M4 10h16"/><path d="m9 15 2 2 4-4"/></svg>
+        </span>
+        <span class="qrw_pf_iconbtn" data-qrw-icon="tshirt" data-qrw-size="20"></span>
+        <span class="qrw_pf_iconbtn" data-qrw-icon="more" data-qrw-size="21"><em>7</em></span>
+      </div>
+    </header>
+
+    <!-- 用户信息卡 -->
+    <section class="qrw_pf_usercard" id="qrw_pf_usercard_logged">
+      <div class="qrw_pf_userrow">
+        <span class="qrw_pf_avatarwrap">
+          <span class="qrw_pf_avatar_fame">FAME</span>
+          <img id="qrw_profile_avatar" src="images/qrw_avatar_02.svg" alt="头像">
+          <span class="qrw_pf_avatar_heart" data-qrw-icon="heart" data-qrw-size="12"></span>
+        </span>
+        <div class="qrw_pf_userinfo">
+          <div class="qrw_pf_name"><b id="qrw_profile_name">木木</b><i class="qrw_pf_vip">V</i><button class="qrw_pf_name_logout" id="qrw_pf_name_logout" type="button" title="退出登录" aria-label="退出登录" data-qrw-icon="logout" data-qrw-size="17"></button></div>
+          <div class="qrw_pf_tags">
+            <span class="qrw_pf_tag qrw_pf_tag_svip">SVIP6</span>
+            <span class="qrw_pf_tag qrw_pf_tag_id">靓 666888</span>
+            <span class="qrw_pf_tag qrw_pf_tag_medal"><span data-qrw-icon="sparkle" data-qrw-size="9"></span> 勋章 22</span>
+          </div>
+          <div class="qrw_pf_coins">金币 <b>145</b> <em>领现金</em> <span data-qrw-icon="right" data-qrw-size="11"></span></div>
+        </div>
+      </div>
+      <div class="qrw_pf_memberrow">
+        <div>
+          <p>会员中心 <span data-qrw-icon="right" data-qrw-size="12"></span></p>
+          <a class="qrw_pf_signin" href="profile.html">签到抽 iPad Pro <em>查看</em></a>
+        </div>
+        <div class="qrw_pf_days"><b>0 2</b><span>连续听歌</span></div>
+      </div>
+    </section>
+
+    <!-- 未登录视图 -->
+    <section class="qrw_pfg" id="qrw_pf_guest" style="display:none;">
+      <!-- 登录卡 -->
+      <div class="qrw_pfg_card">
+        <div class="qrw_pfg_loginrow">
+          <a class="qrw_pfg_loginbtn" href="login.html"><span data-qrw-icon="user" data-qrw-size="18"></span>立即登录</a>
+          <span class="qrw_pfg_logintip">登录云同步个…</span>
+          <a class="qrw_pfg_coin" href="login.html"><em>¥</em>领现金<span data-qrw-icon="right" data-qrw-size="11"></span></a>
+        </div>
+        <div class="qrw_pfg_memberrow">
+          <b>会员中心<span data-qrw-icon="right" data-qrw-size="13"></span></b>
+          <span class="qrw_pfg_membertag">查看会员权益</span>
+          <a class="qrw_pfg_open" href="login.html">去开通</a>
+        </div>
+      </div>
+
+      <!-- 限时秒杀 -->
+      <div class="qrw_pfg_sale">
+        <div class="qrw_pfg_sale_text"><span>hi~</span><b>限时秒杀　低至5折</b></div>
+        <a class="qrw_pfg_sale_btn" href="login.html">立即购买</a>
+        <i class="qrw_pfg_sale_close">×</i>
+      </div>
+
+      <!-- 快捷入口 -->
+      <div class="qrw_pfg_stats">
+        <a href="login.html">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M12 20.5S3.5 15.4 3.5 9.3A4.8 4.8 0 0 1 12 6.2a4.8 4.8 0 0 1 8.5 3.1c0 6.1-8.5 11.2-8.5 11.2Z"/></svg>
+          <b>收藏</b>
+        </a>
+        <a href="login.html">
+          <svg viewBox="0 0 24 24" width="26" height="26"><circle cx="12" cy="12" r="10.5" fill="#17191c"/><path d="M12 6.5v7m0 0 3-3m-3 3-3-3M7 17.5h10" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <b>本地 <em>1</em></b>
+        </a>
+        <a href="login.html">
+          <svg viewBox="0 0 24 24" width="26" height="26"><circle cx="12" cy="12" r="10.5" fill="#17191c"/><path d="M8 9.5v5M12 7.5v9M16 9.5v5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <b>精彩待收听</b>
+        </a>
+        <a href="login.html">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M6 8h12l-.8 12.2a1.8 1.8 0 0 1-1.8 1.7H8.6a1.8 1.8 0 0 1-1.8-1.7L6 8Z"/><path d="M9 8a3 3 0 0 1 6 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <b>已购</b>
+        </a>
+      </div>
+
+      <!-- 最近播放 -->
+      <div class="qrw_pfg_sec">
+        <div class="qrw_pfg_sechead"><h2>最近播放</h2><span data-qrw-icon="right" data-qrw-size="17"></span></div>
+        <a class="qrw_pfg_recent" href="login.html">
+          <span class="qrw_pfg_covers">
+            <img src="images/qrw_cover_13.svg" alt="">
+            <img src="images/qrw_cover_08.svg" alt="">
+            <em data-qrw-icon="play" data-qrw-size="12"></em>
+          </span>
+          <p><b>已播歌曲</b><span>1929首</span></p>
+        </a>
+      </div>
+
+      <!-- 歌单 -->
+      <div class="qrw_pfg_sec">
+        <div class="qrw_pfg_plhead">
+          <div><span>自建歌单</span><b>收藏歌单</b></div>
+          <div class="qrw_pfg_plicons">
+            <span data-qrw-icon="plus" data-qrw-size="20"></span>
+            <span data-qrw-icon="share" data-qrw-size="18"></span>
+            <span data-qrw-icon="right" data-qrw-size="16"></span>
+          </div>
+        </div>
+        <a class="qrw_pfg_plcard" href="login.html">
+          <span class="qrw_pfg_plheart" data-qrw-icon="heart" data-qrw-size="22"></span>
+          登录查看收藏歌单
+        </a>
+      </div>
+
+      <!-- 大家都爱听 -->
+      <div class="qrw_pfg_sec">
+        <div class="qrw_pfg_sechead">
+          <h2>大家都爱听</h2>
+          <div class="qrw_pfg_headicons">
+            <span data-qrw-icon="refresh" data-qrw-size="17"></span>
+            <span data-qrw-icon="close" data-qrw-size="16"></span>
+          </div>
+        </div>
+        <div class="qrw_pfg_hotscroll">
+          <a class="qrw_pfg_hot" href="login.html">
+            <span class="qrw_pfg_hot_img"><img src="images/qrw_cover_08.svg" alt=""><b>1863.4W</b></span>
+            <p>飙升榜</p>
+          </a>
+          <a class="qrw_pfg_hot" href="login.html">
+            <span class="qrw_pfg_hot_img"><img src="images/qrw_cover_13.svg" alt=""><b>940W</b></span>
+            <p>新歌榜</p>
+          </a>
+          <a class="qrw_pfg_hot" href="login.html">
+            <span class="qrw_pfg_hot_img"><img src="images/qrw_playlist_02.svg" alt=""><b>1.2亿</b></span>
+            <p>热歌榜</p>
+          </a>
+        </div>
+      </div>
+
+      <!-- 推荐 -->
+      <div class="qrw_pfg_sec">
+        <div class="qrw_pfg_recscroll">
+          <a class="qrw_pfg_rec" href="login.html">
+            <h3>听到更多流行趋势</h3>
+            <img src="images/qrw_playlist_04.svg" alt="">
+            <div class="qrw_pfg_rec_bottom qrw_pfg_rec_orange"><b>欧美流行</b><span>从《A Thousand Years》听起欧美旋律</span></div>
+          </a>
+          <a class="qrw_pfg_rec" href="login.html">
+            <h3>学习工作提效必备</h3>
+            <img src="images/qrw_cover_06.svg" alt="">
+            <div class="qrw_pfg_rec_bottom qrw_pfg_rec_teal"><b>深度专注</b><span>伴着舒缓旋律迈入专注时刻</span></div>
+          </a>
+          <a class="qrw_pfg_rec" href="login.html">
+            <h3>享受夜晚的松弛</h3>
+            <img src="images/qrw_cover_09.svg" alt="">
+            <div class="qrw_pfg_rec_bottom qrw_pfg_rec_blue"><b>夜晚放松</b><span>把一天的疲惫交给音乐</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 登录后才显示：快捷入口 -->
+    <div class="qrw_pf_entries" id="qrw_pf_entries">
+      <a class="qrw_pf_entry" href="list.html"><i data-qrw-icon="heart" data-qrw-size="22"></i><b id="qrw_stat_fav">961</b><span>收藏</span></a>
+      <a class="qrw_pf_entry" href="list.html"><i data-qrw-icon="download" data-qrw-size="22"></i><b>1</b><span>本地</span></a>
+      <a class="qrw_pf_entry" href="list.html">
+        <i><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 6h11M8 12h11M8 18h11"/><path d="M3 9.5l1.2-3.2 1.6 7.4 1.6-9 1.2 4.8"/></svg></i>
+        <b>1</b><span>有声</span>
+      </a>
+      <a class="qrw_pf_entry" href="list.html"><i data-qrw-icon="bag" data-qrw-size="22"></i><b></b><span>已购</span></a>
+    </div>
+
+    <!-- 最近播放 -->
+    <section class="qrw_pf_block" id="qrw_pf_recent">
+      <div class="qrw_pf_block_head"><h2>最近播放</h2><a href="player.html?id=1"><span data-qrw-icon="right" data-qrw-size="16"></span></a></div>
+      <div class="qrw_me_recent" id="qrw_recent_box"></div>
+    </section>
+
+    <!-- 歌单 -->
+    <section class="qrw_pf_plblock" id="qrw_pf_playlists">
+      <div class="qrw_me_pl_head">
+        <div class="qrw_me_pl_tabs">
+          <button class="qrw_me_pl_tab">自建歌单 <i>0</i></button>
+          <button class="qrw_me_pl_tab qrw_me_pl_tab_active">收藏歌单 <i id="qrw_me_plcount">4</i></button>
+        </div>
+        <div class="qrw_me_pl_icons">
+          <span data-qrw-icon="plus" data-qrw-size="20"></span>
+          <span data-qrw-icon="share" data-qrw-size="18"></span>
+          <span data-qrw-icon="right" data-qrw-size="16"></span>
+        </div>
+      </div>
+      <div class="qrw_me_pls" id="qrw_me_playlists">
+        <div class="qrw_skeleton">正在加载歌单…</div>
+      </div>
+    </section>
+
+    <!-- AI 内容 -->
+    <section class="qrw_pf_plblock qrw_pf_logged_only">
+      <div class="qrw_me_pl_head">
+        <div class="qrw_me_pl_tabs">
+          <button class="qrw_me_pl_tab qrw_me_pl_tab_active">AI作歌</button>
+          <button class="qrw_me_pl_tab">AI唱</button>
+          <button class="qrw_me_pl_tab">AI视频</button>
+          <button class="qrw_me_pl_tab">AI播客</button>
+        </div>
+        <div class="qrw_me_pl_icons">
+          <span data-qrw-icon="plus" data-qrw-size="20"></span>
+          <span data-qrw-icon="right" data-qrw-size="16"></span>
+        </div>
+      </div>
+      <a class="qrw_pf_aicard" href="ai.html">
+        <span class="qrw_pf_aicard_icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v2M12 18v2M4 12h2M18 12h2"/></svg>
+        </span>
+        <div><b>AI帮你写歌</b><span>一句话快速作歌</span></div>
+        <em>›</em>
+      </a>
+    </section>
+
+    <!-- 听歌报告 -->
+    <section class="qrw_pf_block qrw_pf_logged_only">
+      <div class="qrw_pf_block_head"><h2>听歌报告</h2><a href="profile.html"><span data-qrw-icon="right" data-qrw-size="16"></span></a></div>
+      <div class="qrw_pf_report_card">
+        <div class="qrw_pf_report_top">
+          <div>
+            <div class="qrw_pf_report_title">Music Report</div>
+            <div class="qrw_pf_report_sub">遇见你的音乐宇宙</div>
+          </div>
+          <div class="qrw_pf_report_meta">本月已听 <b>0</b> 首<br>好友排行 <b>No.7</b></div>
+        </div>
+        <svg class="qrw_pf_wave" viewBox="0 0 320 48" preserveAspectRatio="none" fill="none">
+          <path d="M0 30 Q 10 10 20 26 T 40 22 T 60 30 T 80 14 T 100 28 T 120 18 T 140 30 T 160 12 T 180 26 T 200 18 T 220 30 T 240 16 T 260 28 T 280 20 T 300 28 T 320 22" stroke="#3b82f6" stroke-width="2" opacity="0.85"/>
+          <path d="M0 34 Q 10 20 20 32 T 40 28 T 60 34 T 80 22 T 100 32 T 120 26 T 140 34 T 160 20 T 180 32 T 200 26 T 220 34 T 240 24 T 260 32 T 280 28 T 300 32 T 320 28" stroke="#93c5fd" stroke-width="1.5" opacity="0.6"/>
+        </svg>
+        <div class="qrw_pf_moment">
+          <div class="qrw_pf_moment_left">
+            <b>#心动瞬间</b>
+            <span>202612收藏的第一首歌</span>
+          </div>
+          <div class="qrw_pf_moment_play">
+            <img src="images/qrw_cover_06.svg" alt="">
+            <div style="min-width:0;">
+              <div style="font-size:12px;color:#17191c;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Try</div>
+              <div style="font-size:10px;color:#8a9099;">Colbie Caillat</div>
+            </div>
+            <em data-qrw-icon="play" data-qrw-size="14"></em>
+          </div>
+        </div>
+        <div class="qrw_pf_segs">
+          <span class="qrw_pf_seg">日</span>
+          <span class="qrw_pf_seg">周</span>
+          <span class="qrw_pf_seg qrw_pf_seg_active">月</span>
+          <span class="qrw_pf_seg">年</span>
+        </div>
+        <div class="qrw_pf_report_empty">此处暂无数据，再多听一些歌吧</div>
+        <div class="qrw_pf_report_minis">
+          <div class="qrw_pf_mini_card"><b>歌手星图</b><span>查看你的歌手图谱</span></div>
+          <div class="qrw_pf_mini_card"><b>口味多样性</b><span class="qrw_pf_big">80分</span></div>
+          <div class="qrw_pf_mini_card"><b>歌词关键词</b><span><span class="qrw_pf_big" style="display:inline">回忆</span> · 18次</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 会员权益报告 -->
+    <section class="qrw_pf_block qrw_pf_logged_only">
+      <div class="qrw_pf_block_head"><h2>会员权益报告</h2><a href="profile.html"><span data-qrw-icon="right" data-qrw-size="16"></span></a></div>
+      <div class="qrw_pf_vip_card">
+        <div class="qrw_pf_vip_head">
+          <div>
+            <b>SVIP6 REPORT</b>
+            <span>11.01 - 11.30</span>
+            <span>本月会员权益使用率</span>
+          </div>
+          <svg class="qrw_pf_ring" viewBox="0 0 56 56">
+            <circle cx="28" cy="28" r="22" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="6"/>
+            <circle cx="28" cy="28" r="22" fill="none" stroke="#d4af5a" stroke-width="6" stroke-linecap="round" stroke-dasharray="138.2" stroke-dashoffset="92.6" transform="rotate(-90 28 28)"/>
+            <text x="28" y="30" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">33%</text>
+            <text x="28" y="42" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-size="7">8/24</text>
+          </svg>
+        </div>
+        <div class="qrw_pf_vip_row2">
+          <div><b>TOP.1 多终端使用权益</b><span>30天享受多端使用权益</span></div>
+          <em data-qrw-icon="music" data-qrw-size="22"></em>
+        </div>
+        <div class="qrw_pf_vip_stats">
+          <div class="qrw_pf_vip_stat"><b>304</b><span>超会音质畅听分钟</span><b style="margin-top:8px">12</b><span>会员身份天数</span></div>
+          <div class="qrw_pf_vip_stat"><b>5次抽奖</b><span>星动福利站</span></div>
+          <div class="qrw_pf_vip_stat"><b>No.7</b><span>好友排名</span><b style="margin-top:8px">11590</b><span>会员成长值</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 大家都爱听 -->
+    <section class="qrw_pf_block qrw_pf_logged_only">
+      <div class="qrw_pf_block_head">
+        <h2>大家都爱听</h2>
+        <div class="qrw_pf_head_icons">
+          <span data-qrw-icon="refresh" data-qrw-size="16"></span>
+          <span data-qrw-icon="close" data-qrw-size="15"></span>
+        </div>
+      </div>
+      <div class="qrw_pf_hot_scroll">
+        <a class="qrw_pf_hot_card" href="rank.html"><b>飙升榜</b><span>1863.4W</span><em>本周飙升最快</em></a>
+        <a class="qrw_pf_hot_card" href="rank.html"><b>新歌榜</b><span>980W</span><em>最新最热新歌</em></a>
+        <a class="qrw_pf_hot_card" href="rank.html"><b>热歌榜</b><span>1.2亿</span><em>全网最热单曲</em></a>
+        <a class="qrw_pf_hot_card" href="rank.html"><b>热播榜</b><span>6620W</span><em>影视热门金曲</em></a>
+        <a class="qrw_pf_hot_card" href="rank.html"><b>蛊真人</b><span>53415.8W</span><em>动漫原声精选</em></a>
+        <a class="qrw_pf_hot_card" href="rank.html"><b>循着光</b><span>4210W</span><em>热门翻唱合集</em></a>
+      </div>
+    </section>
+
+    <a class="qrw_pf_custom" href="profile.html">自定义我的布局</a>
+
+    <!-- 后台/退出（保留功能） -->
+    <div class="qrw_me_links">
+      <a href="admin.html" id="qrw_admin_entry" style="display:none;">进入后台管理</a>
+      <button id="qrw_logout_btn" style="display:none;">退出登录</button>
+    </div>
+  </div>
+
+  <!-- 迷你播放器（默认明日坐标） -->
+  <div class="qrw_mini_player qrw_mini_v2 qrw_me_mini" style="display:none;">
+    <div class="qrw_mini_left">
+      <span class="qrw_h_mini_coverwrap">
+        <img class="qrw_mini_cover" src="images/qrw_cover_05.svg" alt="封面">
+        <em class="qrw_h_mini_tag">明日坐标</em>
+      </span>
+      <div class="qrw_mini_info">
+        <div class="qrw_mini_name">明日坐标</div>
+        <div class="qrw_mini_artist">林俊杰/王者荣耀 -</div>
+      </div>
+    </div>
+    <button class="qrw_mini_heart" data-qrw-icon="heart" data-qrw-size="22"></button>
+    <div class="qrw_mini_actions">
+      <button class="qrw_mini_play" data-qrw-icon="play" data-qrw-size="25"></button>
+      <button class="qrw_mini_list" data-qrw-icon="list" data-qrw-size="23"></button>
+    </div>
+  </div>
+
+  <!-- 底部导航 -->
+  <nav class="qrw_tabbar qrw_pf_tabbar">
+    <a href="index.html"><span data-qrw-icon="home"></span>首页</a>
+    <a href="video.html"><span data-qrw-icon="video"></span>视频</a>
+    <a href="search_tab.html"><span data-qrw-icon="search"></span>搜索</a>
+    <a href="ai.html"><span data-qrw-icon="star"></span>星光</a>
+    <a href="profile.html" class="qrw_tab_active"><span data-qrw-icon="user"></span>我的</a>
+  </nav>
+
+  <script src="js/qrw_common.js"></script>
+  <script src="js/qrw_profile.js"></script>
+</body>
+</html>

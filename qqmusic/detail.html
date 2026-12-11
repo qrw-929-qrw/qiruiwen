@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<!--
+  作者：戚瑞雯
+  创建时间：2026-12-11
+  使用大模型：DeepSeek-V4.1-Flash
+  功能名称：歌单详情 - QQ音乐
+-->
+<!-- 姓名：【戚瑞雯】 | 学号：【24002120520】 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>歌单详情 - QQ音乐</title>
+  <link rel="stylesheet" href="css/qiruiwen.css">
+</head>
+<body>
+  <div class="qrw_page">
+    <header class="qrw_topbar">
+      <a class="qrw_back" id="qrw_detail_back" href="index.html" data-qrw-icon="back"></a>
+      <h1 class="qrw_topbar_title">歌单</h1>
+      <span style="flex:1;"></span>
+      <button class="qrw_icon_btn" data-qrw-icon="share"></button>
+    </header>
+
+    <section class="qrw_detail_head">
+      <div class="qrw_detail_bg"></div>
+      <div class="qrw_detail_inner">
+        <img class="qrw_detail_cover" id="qrw_detail_cover" src="images/qrw_playlist_01.svg" alt="">
+        <div class="qrw_detail_info">
+          <div class="qrw_detail_name" id="qrw_detail_name">正在加载…</div>
+          <div class="qrw_detail_author">
+            <img src="images/qrw_avatar_02.svg" alt="">
+            <span id="qrw_detail_creator">QQ音乐</span>
+          </div>
+          <div class="qrw_detail_stat" id="qrw_detail_stat">--</div>
+        </div>
+      </div>
+      <div class="qrw_detail_actions">
+        <button class="qrw_btn qrw_btn_primary" id="qrw_play_all_btn">
+          <span data-qrw-icon="play" data-qrw-size="16"></span>播放全部
+        </button>
+        <button class="qrw_btn qrw_btn_ghost" id="qrw_collect_btn">
+          <span data-qrw-icon="heart" data-qrw-size="16"></span>收藏
+        </button>
+      </div>
+      <p class="qrw_detail_desc" id="qrw_detail_desc"></p>
+    </section>
+
+    <div class="qrw_song_count" id="qrw_song_count">歌曲 <span>--</span></div>
+    <div class="qrw_song_list" id="qrw_song_list" style="margin:0 16px;"></div>
+
+    <section class="qrw_section">
+      <div class="qrw_section_head">
+        <h2 class="qrw_section_title">相关推荐</h2>
+        <a class="qrw_section_more" href="index.html">更多 <span data-qrw-icon="right"></span></a>
+      </div>
+      <div class="qrw_scroll_x" id="qrw_related_box"></div>
+    </section>
+  </div>
+
+  <div class="qrw_mini_player" style="display:none;">
+    <div class="qrw_mini_left">
+      <img class="qrw_mini_cover" src="images/qrw_cover_01.svg" alt="封面">
+      <div class="qrw_mini_info">
+        <div class="qrw_mini_name">江南 - 林俊杰</div>
+        <div class="qrw_mini_artist">正在播放</div>
+      </div>
+    </div>
+    <div class="qrw_mini_actions">
+      <button class="qrw_mini_play" data-qrw-icon="play"></button>
+      <button class="qrw_mini_list" data-qrw-icon="list"></button>
+    </div>
+  </div>
+
+  <nav class="qrw_tabbar">
+    <a href="index.html"><span data-qrw-icon="home"></span>首页</a>
+    <a href="video.html"><span data-qrw-icon="video"></span>视频</a>
+    <a href="search_tab.html"><span data-qrw-icon="search"></span>搜索</a>
+    <a href="ai.html"><span data-qrw-icon="star"></span>星光</a>
+    <a href="profile.html"><span data-qrw-icon="user"></span>我的</a>
+  </nav>
+
+  <script src="js/qrw_common.js"></script>
+  <script src="js/qrw_detail.js"></script>
+</body>
+</html>

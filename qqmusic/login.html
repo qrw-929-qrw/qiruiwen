@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<!--
+  作者：戚瑞雯
+  创建时间：2026-12-11
+  使用大模型：DeepSeek-V4.1-Flash
+  功能名称：登录 - QQ音乐
+-->
+<!-- 姓名：【戚瑞雯】 | 学号：【24002120520】 | 时间：2026-12-04 | 大模型：DeepSeek-V4.1-Flash -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>登录 - QQ音乐</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/qiruiwen.css">
+</head>
+<body>
+  <div class="qrw_page qrw_lg_page">
+    <a class="qrw_lg_cancel" href="index.html">取消</a>
+
+    <div class="qrw_lg_logo">
+      <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true">
+        <circle cx="12" cy="12" r="11" fill="currentColor" opacity="0.16"/>
+        <path d="M9.6 17.6V7l8-1.8v8.9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="7.4" cy="17.6" r="2.2"/>
+        <circle cx="15.4" cy="15.8" r="2.2"/>
+      </svg>
+      <span>QQ音乐</span>
+    </div>
+
+    <div class="qrw_lg_avatar">
+      <img src="images/qrw_avatar_02.svg" alt="木木头像">
+      <span class="qrw_lg_qqbadge">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+          <path d="M12 3.6c-3.1 0-5.1 2.3-5.1 5.3 0 1.2.2 2.2-.7 3.5-.6.9-1.5 2-1.5 3.2 0 .8.6 1.4 1.5 1.4h11.6c.9 0 1.5-.6 1.5-1.4 0-1.2-.9-2.3-1.5-3.2-.9-1.3-.7-2.3-.7-3.5 0-3-2-5.3-5.1-5.3z" fill="#fff"/>
+          <circle cx="10" cy="9.4" r="1" fill="#12b7f5"/>
+          <circle cx="14" cy="9.4" r="1" fill="#12b7f5"/>
+          <path d="M10.6 11.8c.9.7 1.9.7 2.8 0" fill="none" stroke="#12b7f5" stroke-width="1" stroke-linecap="round"/>
+        </svg>
+      </span>
+    </div>
+    <h1 class="qrw_lg_name">木木</h1>
+    <p class="qrw_lg_last">（上次登录）</p>
+
+    <div class="qrw_lg_actions">
+      <button class="qrw_lg_btn qrw_lg_qq" id="qrw_qq_login">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+          <path d="M12 3.6c-3.1 0-5.1 2.3-5.1 5.3 0 1.2.2 2.2-.7 3.5-.6.9-1.5 2-1.5 3.2 0 .8.6 1.4 1.5 1.4h11.6c.9 0 1.5-.6 1.5-1.4 0-1.2-.9-2.3-1.5-3.2-.9-1.3-.7-2.3-.7-3.5 0-3-2-5.3-5.1-5.3z" fill="#fff"/>
+        </svg>
+        QQ登录
+      </button>
+      <button class="qrw_lg_btn qrw_lg_wx" id="qrw_wx_login">
+        <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true">
+          <path d="M9.3 4.2c-3.6 0-6.5 2.4-6.5 5.4 0 1.7 1 3.2 2.5 4.2l-.6 2 2.3-1.2c.7.2 1.5.3 2.3.3h.5a5 5 0 0 1-.2-1.4c0-3 2.9-5.4 6.4-5.4h.6c-.6-2.3-3.1-3.9-6.1-3.9z" fill="#2fbb4f"/>
+          <path d="M22 13.7c0-2.4-2.4-4.4-5.4-4.4s-5.4 2-5.4 4.4 2.4 4.4 5.4 4.4c.6 0 1.2-.1 1.8-.2l1.9 1-.5-1.7c1.4-.8 2.2-2 2.2-3.5z" fill="#2fbb4f"/>
+          <circle cx="7.4" cy="8.6" r=".9" fill="#fff"/><circle cx="11" cy="8.6" r=".9" fill="#fff"/>
+          <circle cx="14.9" cy="12.6" r=".8" fill="#fff"/><circle cx="18.2" cy="12.6" r=".8" fill="#fff"/>
+        </svg>
+        微信登录
+      </button>
+    </div>
+
+    <div class="qrw_lg_ways">
+      <button id="qrw_phone_login">手机号登录</button>
+      <i></i>
+      <button id="qrw_scan_login">扫码登录</button>
+    </div>
+
+    <div class="qrw_lg_agreement">
+      <span class="qrw_lg_check" id="qrw_lg_check"></span>
+      <p>同意 <b>用户协议</b>、<b>隐私政策</b>、<b>儿童隐私政策</b>、<b>第三方信息共享清单</b></p>
+    </div>
+    <p class="qrw_lg_note">如需快速了解信息收集情况，可参考 <b>隐私政策摘要</b>，QQ 与微信账号的资产和权限不互通</p>
+  </div>
+
+  <div class="qrw_lg_mask" id="qrw_lg_mask">
+    <div class="qrw_lg_sheet">
+      <div class="qrw_lg_sheet_head">
+        <h2>账号密码登录</h2>
+        <button id="qrw_lg_close" data-qrw-icon="close" data-qrw-size="20"></button>
+      </div>
+      <form id="qrw_login_form" novalidate>
+        <div class="qrw_field">
+          <label for="qrw_username">用户名</label>
+          <input id="qrw_username" name="qrw_username" type="text" placeholder="请输入用户名" autocomplete="username">
+          <span class="qrw_field_error" id="qrw_username_error"></span>
+        </div>
+        <div class="qrw_field">
+          <label for="qrw_password">密码</label>
+          <input id="qrw_password" name="qrw_password" type="password" placeholder="请输入密码" autocomplete="current-password">
+          <span class="qrw_field_error" id="qrw_password_error"></span>
+        </div>
+        <button type="submit" class="qrw_btn qrw_btn_primary qrw_btn_block">登录</button>
+        <p class="qrw_lg_tip">演示账号：mumu / 123456　管理员：admin / qrw123456</p>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/qrw_common.js"></script>
+  <script src="js/qrw_auth.js"></script>
+</body>
+</html>

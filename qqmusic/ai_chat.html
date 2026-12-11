@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!--
+  作者：戚瑞雯
+  创建时间：2026-12-11
+  使用大模型：DeepSeek-V4.1-Flash
+  功能名称：元宝 - QQ音乐
+-->
+<!-- 姓名：【戚瑞雯】 | 学号：【24002120520】 | 时间：2026-12-10 | 大模型：DeepSeek-V4.1-Flash -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>元宝 - QQ音乐</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/qiruiwen.css">
+</head>
+<body>
+  <div class="qrw_page qrw_ac_page">
+    <header class="qrw_ac_head">
+      <a class="qrw_ac_back" href="search_tab.html" aria-label="返回" data-qrw-icon="back" data-qrw-size="24"></a>
+      <div class="qrw_ac_title">
+        <span class="qrw_ac_avatar">元</span>
+        <b>元宝</b>
+      </div>
+      <button class="qrw_ac_new" id="qrw_ac_new" type="button" aria-label="新对话" data-qrw-icon="refresh" data-qrw-size="21"></button>
+    </header>
+
+    <div class="qrw_ac_body" id="qrw_ac_body">
+      <div class="qrw_ac_intro">
+        <h1>Hi，我是元宝</h1>
+        <p>今天想听点什么？我来帮你挑</p>
+      </div>
+
+      <div class="qrw_ac_cards">
+        <button class="qrw_ac_card" type="button" data-qrw-ask="我最近一直在循环林俊杰，推荐点类似的歌">
+          <span class="qrw_ac_tag">记忆推荐</span>
+          <b>最近循环</b>
+          <p>林俊杰《江南》</p>
+          <span class="qrw_ac_thumb qrw_ac_g1">🎧</span>
+        </button>
+        <button class="qrw_ac_card" type="button" data-qrw-ask="武汉今天多云18度，适合听什么歌">
+          <span class="qrw_ac_tag">天气歌单</span>
+          <b>武汉 · 多云 18°C</b>
+          <p>适合听点轻快的歌</p>
+          <span class="qrw_ac_thumb qrw_ac_g2">🌤</span>
+        </button>
+        <button class="qrw_ac_card" type="button" data-qrw-ask="晚上总是睡不着，推荐点助眠的歌">
+          <span class="qrw_ac_tag">元宝推荐</span>
+          <b>入睡小 tips</b>
+          <p>白噪音 + 慢摇更配</p>
+          <span class="qrw_ac_thumb qrw_ac_g3">🌙</span>
+        </button>
+        <button class="qrw_ac_card" type="button" data-qrw-ask="下午在客厅喝咖啡，放点爵士吧">
+          <span class="qrw_ac_tag">场景探索</span>
+          <b>客厅里的咖啡时间</b>
+          <p>爵士小调刚刚好</p>
+          <span class="qrw_ac_thumb qrw_ac_g4">☕</span>
+        </button>
+        <button class="qrw_ac_card" type="button" data-qrw-ask="根据我的口味生成一份每日30首歌单">
+          <span class="qrw_ac_tag">歌单推荐</span>
+          <b>每日30首</b>
+          <p>按你的口味生成</p>
+          <span class="qrw_ac_thumb qrw_ac_g5">📻</span>
+        </button>
+        <button class="qrw_ac_card" type="button" data-qrw-ask="随便推荐几首歌，换个心情">
+          <span class="qrw_ac_tag">随便听听</span>
+          <b>换个心情</b>
+          <p>交给元宝随机一下</p>
+          <span class="qrw_ac_thumb qrw_ac_g6">✨</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="qrw_ac_chat" id="qrw_ac_chat" style="display:none;"></div>
+
+    <div class="qrw_ac_bar">
+      <button class="qrw_ac_icon" id="qrw_ac_more" type="button" aria-label="快捷问题" data-qrw-icon="more" data-qrw-size="22"></button>
+      <input class="qrw_ac_input" id="qrw_ac_input" type="text" placeholder="按住和我说话" maxlength="200" autocomplete="off">
+      <button class="qrw_ac_icon qrw_ac_camera" id="qrw_ac_camera" type="button" aria-label="拍照识歌" data-qrw-icon="scan" data-qrw-size="22"></button>
+      <button class="qrw_ac_send" id="qrw_ac_send" type="button" style="display:none;">发送</button>
+    </div>
+  </div>
+
+  <script src="js/qrw_common.js"></script>
+  <script src="js/qrw_ai_chat.js"></script>
+</body>
+</html>

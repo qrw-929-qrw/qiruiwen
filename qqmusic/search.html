@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<!--
+  作者：戚瑞雯
+  创建时间：2026-12-11
+  使用大模型：DeepSeek-V4.1-Flash
+  功能名称：搜索 - QQ音乐
+-->
+<!-- 姓名：【戚瑞雯】 | 学号：【24002120520】 | 时间：2026-12-10 | 大模型：DeepSeek-V4.1-Flash -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>搜索 - QQ音乐</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/qiruiwen.css">
+</head>
+<body>
+  <div class="qrw_page qrw_search_page">
+    <!-- 顶部搜索栏 -->
+    <header class="qrw_sr_head">
+      <a class="qrw_sr_back" href="index.html" aria-label="返回" data-qrw-icon="back" data-qrw-size="22"></a>
+      <form class="qrw_sr_bar" id="qrw_sr_form">
+        <span class="qrw_sr_bar_icon" data-qrw-icon="search" data-qrw-size="18"></span>
+        <input class="qrw_sr_input" id="qrw_sr_input" type="search" placeholder="林俊杰歌词卡" autocomplete="off">
+        <button class="qrw_sr_clear" id="qrw_sr_clear" type="button" aria-label="清空" data-qrw-icon="close" data-qrw-size="14"></button>
+      </form>
+    </header>
+
+    <!-- 快捷入口 / 广告 / 历史 / 发现 / 榜单：默认发现视图 -->
+    <div id="qrw_sr_discover">
+    <!-- 快捷入口 -->
+    <div class="qrw_sr_entries">
+      <a class="qrw_sr_entry" href="list.html">
+        <span class="qrw_sr_entry_pic">
+          <img src="images/qrw_cover_02.svg" alt="歌手">
+          <em class="qrw_sr_entry_badge">新歌</em>
+        </span>
+        <b>歌手</b>
+      </a>
+      <a class="qrw_sr_entry" href="list.html">
+        <span class="qrw_sr_entry_icon" data-qrw-icon="chart" data-qrw-size="22"></span>
+        <b>热歌榜</b>
+      </a>
+      <a class="qrw_sr_entry" href="list.html">
+        <span class="qrw_sr_entry_icon" data-qrw-icon="bag" data-qrw-size="22"></span>
+        <b>扑淘商城</b>
+      </a>
+      <a class="qrw_sr_entry" href="list.html">
+        <span class="qrw_sr_entry_icon" data-qrw-icon="crown" data-qrw-size="22"></span>
+        <b>听书会员</b>
+      </a>
+    </div>
+
+    <!-- 广告横幅 -->
+    <div class="qrw_sr_banner">
+      <span class="qrw_sr_banner_gift" data-qrw-icon="sparkle" data-qrw-size="18"></span>
+      <div class="qrw_sr_banner_text">
+        <b>来元宝免费领豪华绿钻</b>
+        <i>最高领月卡，畅听VIP歌曲</i>
+      </div>
+      <span class="qrw_sr_banner_ad">广告</span>
+      <button class="qrw_sr_banner_close" aria-label="关闭" data-qrw-icon="close" data-qrw-size="12"></button>
+    </div>
+
+    <!-- 搜索历史 -->
+    <section class="qrw_sr_card qrw_sr_history">
+      <div class="qrw_sr_card_head">
+        <h3>搜索历史</h3>
+        <button class="qrw_sr_history_clear" id="qrw_sr_history_clear" aria-label="清空搜索历史" data-qrw-icon="trash" data-qrw-size="18"></button>
+      </div>
+      <div class="qrw_sr_chips" id="qrw_sr_chips">
+        <button class="qrw_sr_chip" type="button"><em>江南</em> 林俊杰</button>
+        <button class="qrw_sr_chip" type="button">江南雪</button>
+        <button class="qrw_sr_chip" type="button">我还想她</button>
+        <button class="qrw_sr_chip qrw_sr_chip_more" type="button" aria-label="展开更多" data-qrw-icon="down" data-qrw-size="16"></button>
+      </div>
+    </section>
+
+    <!-- 搜索发现 -->
+    <section class="qrw_sr_card qrw_sr_find">
+      <div class="qrw_sr_card_head">
+        <h3>搜索发现</h3>
+        <button class="qrw_sr_refresh" id="qrw_sr_refresh" aria-label="换一批" data-qrw-icon="refresh" data-qrw-size="16"></button>
+      </div>
+      <div class="qrw_sr_find_grid">
+        <button class="qrw_sr_find_item" type="button" data-qrw-word="江南雪礼越">江南雪礼越</button>
+        <button class="qrw_sr_find_item" type="button" data-qrw-word="林俊杰"><span>林俊杰</span><i>搜江南林俊杰的还会搜</i></button>
+        <button class="qrw_sr_find_item" type="button" data-qrw-word="白话 红楼梦">白话 红楼梦</button>
+        <button class="qrw_sr_find_item" type="button" data-qrw-word="我们太倔强连天都不忍">我们太倔强连天都不忍</button>
+        <button class="qrw_sr_find_item" type="button" data-qrw-word="医道官途">医道官途</button>
+        <button class="qrw_sr_find_item" type="button" data-qrw-word="一眼万年我还想他">一眼万年我还想他</button>
+        <button class="qrw_sr_find_item" type="button" data-qrw-word="王菲"><span>王菲</span><i>近期循环</i></button>
+        <button class="qrw_sr_find_item" type="button" data-qrw-word="徐佳莹"><span>徐佳莹</span><i>我的聆听记录</i></button>
+      </div>
+    </section>
+
+    <!-- 热门搜索 / 我的热搜 -->
+    <div class="qrw_sr_ranks">
+      <section class="qrw_sr_rank_card">
+        <div class="qrw_sr_rank_head">
+          <h3>热门搜索</h3>
+          <span class="qrw_sr_rank_play" data-qrw-icon="play" data-qrw-size="12"></span>
+        </div>
+        <div class="qrw_sr_rank_list" id="qrw_sr_hot_list"></div>
+      </section>
+      <section class="qrw_sr_rank_card">
+        <div class="qrw_sr_rank_head">
+          <h3>我的热搜</h3>
+          <span class="qrw_sr_rank_play" data-qrw-icon="play" data-qrw-size="12"></span>
+        </div>
+        <div class="qrw_sr_rank_list" id="qrw_sr_mine_list"></div>
+      </section>
+    </div>
+    </div>
+
+    <!-- 搜索结果 -->
+    <section class="qrw_sr_results" id="qrw_sr_results" style="display:none;">
+      <div class="qrw_sr_tabs" id="qrw_sr_tabs">
+        <button class="qrw_sr_tab qrw_sr_tab_on" type="button">综合</button>
+        <button class="qrw_sr_tab" type="button">歌曲</button>
+        <button class="qrw_sr_tab" type="button">歌单</button>
+        <button class="qrw_sr_tab" type="button">节目</button>
+        <button class="qrw_sr_tab" type="button">专辑</button>
+        <button class="qrw_sr_tab" type="button">歌手</button>
+        <button class="qrw_sr_tab" type="button">视频</button>
+      </div>
+
+      <div class="qrw_sr_artist" id="qrw_sr_artist" style="display:none;">
+        <div class="qrw_sr_artist_main">
+          <img class="qrw_sr_artist_avatar" id="qrw_sr_artist_avatar" src="images/qrw_cover_01.svg" alt="歌手">
+          <div class="qrw_sr_artist_info">
+            <b id="qrw_sr_artist_name">歌手</b>
+            <i id="qrw_sr_artist_stats">歌曲:0 专辑:0</i>
+            <em id="qrw_sr_artist_fans">2602.4万人关注</em>
+          </div>
+          <span class="qrw_sr_artist_play" data-qrw-icon="play" data-qrw-size="16"></span>
+        </div>
+        <div class="qrw_sr_media" id="qrw_sr_media"></div>
+      </div>
+
+      <div class="qrw_sr_single_head">
+        <h3>单曲</h3>
+        <button class="qrw_sr_expand" id="qrw_sr_expand" type="button">全部展开 <span data-qrw-icon="down" data-qrw-size="12"></span></button>
+        <span class="qrw_sr_single_play" data-qrw-icon="play" data-qrw-size="13"></span>
+      </div>
+      <div class="qrw_sr_results_list" id="qrw_sr_results_list"></div>
+      <div class="qrw_sr_empty" id="qrw_sr_empty" style="display:none;">暂无相关结果，换个关键词试试</div>
+
+      <div class="qrw_sr_keywords">
+        <h3>关键词</h3>
+        <div class="qrw_sr_keyword_list" id="qrw_sr_keywords"></div>
+      </div>
+    </section>
+
+    <!-- 迷你播放器 -->
+    <div class="qrw_mini_player qrw_mini_v2 qrw_sp_mini" style="display:none;">
+      <div class="qrw_mini_left">
+        <span class="qrw_h_mini_coverwrap">
+          <img class="qrw_mini_cover" src="images/qrw_cover_05.svg" alt="封面">
+          <em class="qrw_h_mini_tag qrw_sp_tag">明日坐标</em>
+        </span>
+        <div class="qrw_mini_info">
+          <div class="qrw_mini_name">明日坐标</div>
+          <div class="qrw_mini_artist"> -</div>
+        </div>
+      </div>
+      <button class="qrw_mini_heart" data-qrw-icon="heart" data-qrw-size="22"></button>
+      <div class="qrw_mini_actions">
+        <button class="qrw_mini_play" data-qrw-icon="play" data-qrw-size="25"></button>
+        <button class="qrw_mini_list" data-qrw-icon="list" data-qrw-size="23"></button>
+      </div>
+    </div>
+
+    <!-- 底部导航 -->
+    <nav class="qrw_tabbar qrw_sp_tabbar">
+      <a href="index.html"><span data-qrw-icon="home"></span>首页</a>
+      <a href="video.html"><span data-qrw-icon="video"></span>视频</a>
+      <a href="search_tab.html" class="qrw_tab_active"><span data-qrw-icon="search"></span>搜索</a>
+      <a href="ai.html"><span data-qrw-icon="star"></span>星光</a>
+      <a href="profile.html"><span data-qrw-icon="user"></span>我的</a>
+    </nav>
+  </div>
+
+  <script src="js/qrw_common.js"></script>
+  <script src="js/qrw_search.js"></script>
+</body>
+</html>

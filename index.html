@@ -235,6 +235,28 @@
 
         .directory-list a::after { content: "↗"; color: var(--muted); }
 
+        .directory-list .qrw_group {
+            grid-column: 1 / -1;
+            border: 1px solid var(--line);
+            background: rgba(18, 26, 33, .45);
+        }
+
+        .qrw_group summary {
+            padding: 16px;
+            color: var(--ink);
+            cursor: pointer;
+            font-weight: 700;
+        }
+
+        .qrw_group[open] summary { color: var(--yellow); }
+
+        .qrw_group_links {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+            padding: 0 12px 12px;
+        }
+
         .note {
             padding: 26px;
             color: #0b1116;
@@ -261,7 +283,7 @@
             header { min-height: 500px; padding: 42px 0 60px; }
             h1 { font-size: clamp(2.7rem, 15vw, 5rem); }
             .module-grid, .directory { grid-template-columns: 1fr; }
-            .directory-list { grid-template-columns: 1fr; }
+            .directory-list, .qrw_group_links { grid-template-columns: 1fr; }
             .section-heading { display: block; }
             .section-heading p { margin-top: 7px; }
         }
@@ -359,6 +381,150 @@
                     <a href="qqmusic/search_tab.html">QQ音乐项目 · 搜索选项卡</a>
                     <a href="qqmusic/song_detail.html">QQ音乐项目 · 歌曲详情</a>
                     <a href="qqmusic/video.html">QQ音乐项目 · 视频</a>
+
+                    <details class="qrw_group">
+                        <summary>24002120520-戚瑞雯 · 独立页面（1）</summary>
+                        <div class="qrw_group_links">
+                            <a href="../../24002120520-戚瑞雯/qqmusic_mobile_24002120520_qrw.html">QQ音乐移动端独立页面</a>
+                        </div>
+                    </details>
+
+                    <details class="qrw_group">
+                        <summary>qrw · 课程作业项目（13）</summary>
+                        <div class="qrw_group_links">
+                            <a href="../../qrw/frontend/index.html">课程作业项目首页</a>
+                            <a href="../../qrw/frontend/database.html">数据库连接</a>
+                            <a href="../../qrw/frontend/news.html">科技新闻</a>
+                            <a href="../../qrw/frontend/gallery.html">科技图文</a>
+                            <a href="../../qrw/frontend/chat.html">中华美食街在线客服</a>
+                            <a href="../../qrw/frontend/service.html">在线客服</a>
+                            <a href="../../qrw/frontend/kb.html">知识库管理</a>
+                            <a href="../../qrw/frontend/kb_qa.html">知识库问答</a>
+                            <a href="../../qrw/frontend/vision.html">图像识别</a>
+                            <a href="../../qrw/frontend/asr.html">语音识别</a>
+                            <a href="../../qrw/frontend/llm_demo.html">LLM 实践测试展示</a>
+                            <a href="../../qrw/frontend/qqmusic.html">QQ音乐 AI 助手</a>
+                            <a href="../../qrw/public_demo/index.html">LLM 实践公开演示</a>
+                        </div>
+                    </details>
+
+                    <details class="qrw_group">
+                        <summary>qrw2 · 课程作业项目（1）</summary>
+                        <div class="qrw_group_links">
+                            <a href="../../qrw2/frontend/index.html">QQ音乐作业 Demo</a>
+                        </div>
+                    </details>
+
+                    <details class="qrw_group">
+                        <summary>三级项目 · 原始页面（13）</summary>
+                        <div class="qrw_group_links">
+                            <a href="../../三级项目/frontend/index.html">前台首页</a>
+                            <a href="../../三级项目/frontend/admin.html">后台管理</a>
+                            <a href="../../三级项目/frontend/ai.html">星光</a>
+                            <a href="../../三级项目/frontend/ai_chat.html">元宝 AI 对话</a>
+                            <a href="../../三级项目/frontend/detail.html">歌单详情</a>
+                            <a href="../../三级项目/frontend/list.html">我的收藏</a>
+                            <a href="../../三级项目/frontend/login.html">登录</a>
+                            <a href="../../三级项目/frontend/player.html">正在播放</a>
+                            <a href="../../三级项目/frontend/profile.html">我的</a>
+                            <a href="../../三级项目/frontend/search.html">搜索</a>
+                            <a href="../../三级项目/frontend/search_tab.html">搜索选项卡</a>
+                            <a href="../../三级项目/frontend/song_detail.html">歌曲详情</a>
+                            <a href="../../三级项目/frontend/video.html">视频</a>
+                        </div>
+                    </details>
+
+                    <details class="qrw_group">
+                        <summary>四级项目三 · 全部页面（13）</summary>
+                        <div class="qrw_group_links">
+                            <a href="../../四级项目三/frontend/index.html">课程作业项目首页</a>
+                            <a href="../../四级项目三/frontend/database.html">数据库连接</a>
+                            <a href="../../四级项目三/frontend/news.html">科技新闻</a>
+                            <a href="../../四级项目三/frontend/gallery.html">科技图文</a>
+                            <a href="../../四级项目三/frontend/chat.html">中华美食街在线客服</a>
+                            <a href="../../四级项目三/frontend/service.html">在线客服</a>
+                            <a href="../../四级项目三/frontend/kb.html">知识库管理</a>
+                            <a href="../../四级项目三/frontend/kb_qa.html">知识库问答</a>
+                            <a href="../../四级项目三/frontend/vision.html">图像识别</a>
+                            <a href="../../四级项目三/frontend/asr.html">语音识别</a>
+                            <a href="../../四级项目三/frontend/llm_demo.html">LLM 实践测试展示</a>
+                            <a href="../../四级项目三/frontend/qqmusic.html">QQ音乐 AI 助手</a>
+                            <a href="../../四级项目三/public_demo/index.html">LLM 实践公开演示</a>
+                        </div>
+                    </details>
+
+                    <details class="qrw_group">
+                        <summary>高级网页设计 · webqrw 外部页面（10）</summary>
+                        <div class="qrw_group_links">
+                            <a href="../iconfont-1.html">Font Awesome 字体图标</a>
+                            <a href="../iconfont-2.html">Lucide SVG 图标</a>
+                            <a href="../mobile-gesture.html">移动端手势卡片</a>
+                            <a href="../mobile-sensor.html">摇一摇移动端交互</a>
+                            <a href="../mobile-zoom.html">移动端图片查看器</a>
+                            <a href="../poem-gallery.html">诗词图文页</a>
+                            <a href="../qrw/11.4.html">11.4 旅游投诉新闻选项卡</a>
+                            <a href="../qrw/index.html">qrw 新闻选项卡项目</a>
+                            <a href="../qrw/starter-level1-520-qrw.html">学生成绩分析面板 · 等级一</a>
+                            <a href="../qrw/swiper-task.html">Swiper 轮播课堂任务</a>
+                        </div>
+                    </details>
+
+                    <details class="qrw_group">
+                        <summary>Swiper · 第三方演示页面（51）</summary>
+                        <div class="qrw_group_links">
+                            <a href="../qrw/swiper/demo/010-default.html">010-default</a>
+                            <a href="../qrw/swiper/demo/020-navigation.html">020-navigation</a>
+                            <a href="../qrw/swiper/demo/030-pagination.html">030-pagination</a>
+                            <a href="../qrw/swiper/demo/040-pagination-dynamic.html">040-pagination-dynamic</a>
+                            <a href="../qrw/swiper/demo/050-pagination-progress.html">050-pagination-progress</a>
+                            <a href="../qrw/swiper/demo/060-pagination-fraction.html">060-pagination-fraction</a>
+                            <a href="../qrw/swiper/demo/070-pagination-custom.html">070-pagination-custom</a>
+                            <a href="../qrw/swiper/demo/080-scrollbar.html">080-scrollbar</a>
+                            <a href="../qrw/swiper/demo/090-vertical.html">090-vertical</a>
+                            <a href="../qrw/swiper/demo/100-space-between.html">100-space-between</a>
+                            <a href="../qrw/swiper/demo/110-slides-per-view.html">110-slides-per-view</a>
+                            <a href="../qrw/swiper/demo/120-slides-per-view-auto.html">120-slides-per-view-auto</a>
+                            <a href="../qrw/swiper/demo/130-centered.html">130-centered</a>
+                            <a href="../qrw/swiper/demo/140-centered-auto.html">140-centered-auto</a>
+                            <a href="../qrw/swiper/demo/145-css-mode.html">145-css-mode</a>
+                            <a href="../qrw/swiper/demo/150-freemode.html">150-freemode</a>
+                            <a href="../qrw/swiper/demo/160-scroll-container.html">160-scroll-container</a>
+                            <a href="../qrw/swiper/demo/170-grid.html">170-grid</a>
+                            <a href="../qrw/swiper/demo/180-nested.html">180-nested</a>
+                            <a href="../qrw/swiper/demo/190-grab-cursor.html">190-grab-cursor</a>
+                            <a href="../qrw/swiper/demo/200-infinite-loop.html">200-infinite-loop</a>
+                            <a href="../qrw/swiper/demo/211-slides-per-group-skip.html">211-slides-per-group-skip</a>
+                            <a href="../qrw/swiper/demo/220-effect-fade.html">220-effect-fade</a>
+                            <a href="../qrw/swiper/demo/230-effect-cube.html">230-effect-cube</a>
+                            <a href="../qrw/swiper/demo/240-effect-coverflow.html">240-effect-coverflow</a>
+                            <a href="../qrw/swiper/demo/250-effect-flip.html">250-effect-flip</a>
+                            <a href="../qrw/swiper/demo/255-effect-cards.html">255-effect-cards</a>
+                            <a href="../qrw/swiper/demo/257-effect-creative.html">257-effect-creative</a>
+                            <a href="../qrw/swiper/demo/260-keyboard-control.html">260-keyboard-control</a>
+                            <a href="../qrw/swiper/demo/270-mousewheel-control.html">270-mousewheel-control</a>
+                            <a href="../qrw/swiper/demo/280-autoplay.html">280-autoplay</a>
+                            <a href="../qrw/swiper/demo/285-autoplay-progress.html">285-autoplay-progress</a>
+                            <a href="../qrw/swiper/demo/290-manipulation.html">290-manipulation</a>
+                            <a href="../qrw/swiper/demo/300-thumbs-gallery.html">300-thumbs-gallery</a>
+                            <a href="../qrw/swiper/demo/310-thumbs-gallery-loop.html">310-thumbs-gallery-loop</a>
+                            <a href="../qrw/swiper/demo/320-multiple-swipers.html">320-multiple-swipers</a>
+                            <a href="../qrw/swiper/demo/330-hash-navigation.html">330-hash-navigation</a>
+                            <a href="../qrw/swiper/demo/340-history.html">340-history</a>
+                            <a href="../qrw/swiper/demo/350-rtl.html">350-rtl</a>
+                            <a href="../qrw/swiper/demo/360-parallax.html">360-parallax</a>
+                            <a href="../qrw/swiper/demo/370-lazy-load-images.html">370-lazy-load-images</a>
+                            <a href="../qrw/swiper/demo/380-responsive-breakpoints.html">380-responsive-breakpoints</a>
+                            <a href="../qrw/swiper/demo/381-ratio-breakpoints.html">381-ratio-breakpoints</a>
+                            <a href="../qrw/swiper/demo/390-autoheight.html">390-autoheight</a>
+                            <a href="../qrw/swiper/demo/400-zoom.html">400-zoom</a>
+                            <a href="../qrw/swiper/demo/410-virtual-slides.html">410-virtual-slides</a>
+                            <a href="../qrw/swiper/demo/420-custom-plugin.html">420-custom-plugin</a>
+                            <a href="../qrw/swiper/demo/430-slideable-menu.html">430-slideable-menu</a>
+                            <a href="../qrw/swiper/demo/440-change-direction.html">440-change-direction</a>
+                            <a href="../qrw/swiper/demo/450-watch-slides-visibility.html">450-watch-slides-visibility</a>
+                            <a href="../qrw/swiper/demo/500-rewind.html">500-rewind</a>
+                        </div>
+                    </details>
                 </nav>
                 <aside class="note">
                     <h3>本次课堂实践提示词</h3>
